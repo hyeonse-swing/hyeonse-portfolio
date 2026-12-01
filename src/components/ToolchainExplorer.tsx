@@ -53,5 +53,8 @@ export default function ToolchainExplorer({ locale }: { locale: Locale }) {
     <p className={styles.note}><a href={localizedPath(locale, '/notes/return-desk-approval-regression/')}>
       {locale === 'en' ? 'Follow one captured error through a reviewed case and two runs ↗' : '오류 하나가 검토 케이스와 두 실행으로 이어진 사례 보기 ↗'}
     </a></p>
+    <p className={styles.note}><a href={locale === 'en' ? 'https://qa.hyeonse.dev/' : 'https://qa.hyeonse.dev/?lang=ko'} target="_blank" rel="noreferrer">
+      {locale === 'en' ? 'Explore standalone and paired package setups on @ihyeon QA Suite ↗' : '@ihyeon QA Suite에서 단독 사용과 선택적 연결 구성 보기 ↗'}
+    </a></p>
   </details>;
 }

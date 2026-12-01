@@ -27,7 +27,7 @@ type ToolchainCopy = {
 const copy: Record<Locale, ToolchainCopy> = {
   ko: {
     title: '오류 수집부터 테스트 실행까지',
-    intro: '브라우저 오류가 회귀 테스트 후보와 실행 결과로 이어지는 흐름을 예시로 살펴보세요.',
+    intro: '각 도구는 단독으로 사용할 수 있고, 원할 때 브라우저 오류를 회귀 테스트 후보와 실행 결과로 이어 볼 수 있어요.',
     exampleLabel: '가상 예시',
     selectLabel: '살펴볼 도구',
     inputLabel: '받는 정보',
@@ -68,7 +68,7 @@ const copy: Record<Locale, ToolchainCopy> = {
   },
   en: {
     title: 'From a captured error to a test run',
-    intro: 'Follow an example from a browser error to a regression test candidate and a run result.',
+    intro: 'Each tool works on its own, or you can pair them from a browser error to a regression test candidate and a run result.',
     exampleLabel: 'Fictional example',
     selectLabel: 'Choose a tool',
     inputLabel: 'Input',
