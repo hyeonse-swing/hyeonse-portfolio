@@ -64,6 +64,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       links: [
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/flow-qa' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/flow-qa' },
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: '릴리스 기록', href: 'https://github.com/hyeonse-swing/flow-qa/blob/main/docs/releases.md' },
         { label: '검증 예제 · 리턴 데스크', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md' },
       ],
@@ -91,6 +92,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
         { label: 'SDK · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log' },
         { label: 'React · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log-react' },
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: '오류 뷰어', href: 'https://hyeonse-swing.github.io/browser-error-log/' },
         { label: '오류 ID → 테스트 → 복구 예제', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md#한국어' },
       ],
@@ -117,6 +119,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       links: [
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/error-to-test' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/error-to-test' },
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: '최신 릴리스', href: 'https://github.com/hyeonse-swing/error-to-test/releases/latest' },
         { label: '검증 예제 · 리턴 데스크', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md' },
       ],
@@ -143,6 +146,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { label: '웹 데모', href: 'https://return-desk.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/return-review-console' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/return-review-console' },
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'QA 연결 예제', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md' },
         { label: '실행 근거 사례', href: '/notes/return-desk-approval-regression/' },
       ],
@@ -241,6 +245,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       links: [
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/flow-qa' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/flow-qa' },
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/' },
         { label: 'Release notes', href: 'https://github.com/hyeonse-swing/flow-qa/blob/main/docs/releases.md' },
         { label: 'QA example · Return Desk', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md' },
       ],
@@ -268,6 +273,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
         { label: 'SDK · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log' },
         { label: 'React · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log-react' },
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/' },
         { label: 'Error ID → test → recovery example', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md#english' },
         { label: 'Error viewer', href: 'https://hyeonse-swing.github.io/browser-error-log/' },
       ],
@@ -294,6 +300,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       links: [
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/error-to-test' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/error-to-test' },
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/' },
         { label: 'Latest release', href: 'https://github.com/hyeonse-swing/error-to-test/releases/latest' },
         { label: 'QA example · Return Desk', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md' },
       ],
@@ -320,6 +327,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { label: 'Web demo', href: 'https://return-desk.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/return-review-console' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/return-review-console' },
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/' },
         { label: 'QA example', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md' },
         { label: 'Case with execution evidence', href: '/en/notes/return-desk-approval-regression/' },
       ],
