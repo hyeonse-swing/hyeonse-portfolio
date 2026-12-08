@@ -4,7 +4,7 @@ description: 'Fixing UI state around login and session changes, building settlem
 date: '2026-11-16'
 activity:
   label: 'Work period'
-  text: 'During my time at The Swing'
+  text: 'During my time at The SWING'
 tags: ['Operations tools', 'TypeScript', 'Shared modules']
 projects: ['swing-admin']
 draft: false

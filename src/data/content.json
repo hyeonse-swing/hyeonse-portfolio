@@ -1,6 +1,6 @@
 {
   "locale": "ko-KR",
-  "asOf": "2026-10-03",
+  "asOf": "2026-12-08",
   "identity": {
     "name": "임현세",
     "romanizedName": "Hyeonse Im",
@@ -229,5 +229,5 @@
     "Vitest",
     "Playwright"
   ],
-  "disclosure": "산업기능요원 복무 종료 예정일은 2026.11.23이에요. 정확한 입사 가능일은 협의가 필요해요."
+  "disclosure": "산업기능요원 복무를 2026.11.23에 마쳤어요. 정확한 입사 가능일은 협의가 가능해요."
 }
