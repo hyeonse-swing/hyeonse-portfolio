@@ -11,8 +11,8 @@ export function pageMetadata(locale: Locale, path: string, title: string, descri
     title: path === '/' ? { absolute: title } : title,
     description,
     alternates: { canonical: localizedPath(locale, path), languages: { ko: path, en: localizedPath('en', path), 'x-default': path } },
-    openGraph: { title, description, url: localizedPath(locale, path), type: 'website', locale: locale === 'ko' ? 'ko_KR' : 'en_US', alternateLocale: locale === 'ko' ? 'en_US' : 'ko_KR', images: [{ url: '/social.png', width: 1200, height: 630 }] },
-    twitter: { card: 'summary_large_image', title, description },
+    openGraph: { siteName: locale === 'ko' ? '임현세 — Frontend Engineer' : 'Hyeonse Im — Frontend Engineer', title, description, url: localizedPath(locale, path), type: 'website', locale: locale === 'ko' ? 'ko_KR' : 'en_US', alternateLocale: locale === 'ko' ? 'en_US' : 'ko_KR', images: [{ url: '/social.png', width: 1200, height: 630, alt: title }] },
+    twitter: { card: 'summary_large_image', title, description, images: ['/social.png'] },
   };
 }
 

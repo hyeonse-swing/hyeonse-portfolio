@@ -1,6 +1,6 @@
 {
   "locale": "en-US",
-  "asOf": "2026-10-03",
+  "asOf": "2026-12-08",
   "identity": {
     "name": "Hyeonse Im",
     "romanizedName": "Hyeonse Im",
@@ -100,5 +100,5 @@
   "education": { "school": "Gwangju Software Meister High School", "major": "Software Development", "period": "2017.01–2020.01" },
   "certificate": { "name": "Information Processing Craftsman", "earned": "2023.09" },
   "technology": ["React", "TypeScript", "JavaScript", "Next.js", "Vite", "TanStack Query", "TanStack Router", "Zustand", "Tailwind CSS", "Ant Design", "Vitest", "Playwright"],
-  "disclosure": "My industrial technical personnel service is scheduled to end on 2026.11.23. The exact start date needs to be discussed."
+  "disclosure": "I completed my industrial technical personnel service on 2026.11.23. Start date is open for discussion."
 }

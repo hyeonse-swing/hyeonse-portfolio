@@ -40,7 +40,7 @@ The target fingerprint identifies which run a result belongs to; it does not ano
 
 ## Public sources
 
-- [Pinned README](https://github.com/hyeonse-swing/error-to-test/blob/514616f3cb7a1c31845b07de6faad26f14b8f935/README.ko.md)
+- [Pinned README](https://github.com/hyeonse-swing/error-to-test/blob/514616f3cb7a1c31845b07de6faad26f14b8f935/README.md)
 - [Input source handling](https://github.com/hyeonse-swing/error-to-test/blob/514616f3cb7a1c31845b07de6faad26f14b8f935/src/input-source.ts) · [Signature comparison](https://github.com/hyeonse-swing/error-to-test/blob/514616f3cb7a1c31845b07de6faad26f14b8f935/src/comparison.ts) · [Result linking](https://github.com/hyeonse-swing/error-to-test/blob/514616f3cb7a1c31845b07de6faad26f14b8f935/src/results.ts)
 - [Pinned v0.3.0 release and verification record](https://github.com/hyeonse-swing/error-to-test/blob/8fa0651ea18833206423010e1d71be99537afea6/docs/releases.md)
 - [v0.5.0 release](https://github.com/hyeonse-swing/error-to-test/releases/tag/v0.5.0) · [v0.5.2 release and Korean guide](https://github.com/hyeonse-swing/error-to-test/releases/tag/v0.5.2)

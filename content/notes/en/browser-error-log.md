@@ -40,6 +40,6 @@ Even with a self-hosted collector, error messages and app-supplied values can co
 
 ## Public sources
 
-- [Pinned README](https://github.com/hyeonse-swing/browser-error-log/blob/413c8d1e42532a84a314e6b1003b52f9eb64a091/README.ko.md) · [Browser SDK](https://github.com/hyeonse-swing/browser-error-log/blob/413c8d1e42532a84a314e6b1003b52f9eb64a091/packages/browser/src/index.ts)
+- [Pinned README](https://github.com/hyeonse-swing/browser-error-log/blob/413c8d1e42532a84a314e6b1003b52f9eb64a091/README.md) · [Browser SDK](https://github.com/hyeonse-swing/browser-error-log/blob/413c8d1e42532a84a314e6b1003b52f9eb64a091/packages/browser/src/index.ts)
 - [v0.2.11 release](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.11) · [SQLite export change](https://github.com/hyeonse-swing/browser-error-log/commit/62be06359dbb0c706925bb2508ed2cdfcbc37007)
 - [v0.2.21 release and source-map example](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.21) · [v0.2.22 release](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.22)

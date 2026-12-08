@@ -140,3 +140,11 @@ body { isolation: isolate; }
     }
   }
 }
+
+@media print {
+  .site-header, .skip-link, .footer-baseline a[href="#top"], body::before {
+    display: none !important;
+  }
+  main { padding-top: 0 !important; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 10pt; font-weight: 400; }
+}

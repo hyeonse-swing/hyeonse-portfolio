@@ -26,7 +26,7 @@ export default function PersonalProjects({ locale, projects, detailed = false }:
           <h3>{project.name}</h3>
           <p>{project.summary}</p>
           <div className={styles.links}>
-            {project.links[0] && <ProjectLink {...project.links[0]} />}
+            {project.links.slice(0, 2).map(link => <ProjectLink key={link.href} {...link} />)}
             {notesByProject.get(project.id)?.[0] && <a href={localizedPath(locale, `/notes/${notesByProject.get(project.id)![0].slug}/`)}>{en ? 'Project note' : '프로젝트 기록'} <span aria-hidden="true">↗</span></a>}
           </div>
         </div>
@@ -45,7 +45,7 @@ export default function PersonalProjects({ locale, projects, detailed = false }:
             {project.stack.length > 0 && <ul className={styles.stack} aria-label={en ? 'Technology stack' : '기술 스택'}>{project.stack.map(item => <li key={item}>{item}</li>)}</ul>}
             <div className={styles.detailFooter}>
               <p className={styles.release}><span>{en ? 'RELEASE' : '배포'}</span>{project.release}</p>
-              <div className={styles.links}>{project.links.slice(1).map(link => <ProjectLink key={link.href} {...link} />)}{notesByProject.get(project.id)!.slice(1).map(note => <a key={note.slug} href={localizedPath(locale, `/notes/${note.slug}/`)}>{note.title} →</a>)}</div>
+              <div className={styles.links}>{project.links.slice(2).map(link => <ProjectLink key={link.href} {...link} />)}{notesByProject.get(project.id)!.slice(1).map(note => <a key={note.slug} href={localizedPath(locale, `/notes/${note.slug}/`)}>{note.title} →</a>)}</div>
             </div>
           </div>
         </details>

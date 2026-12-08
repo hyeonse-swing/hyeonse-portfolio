@@ -17,6 +17,7 @@ export default function AboutPage({ locale }: { locale: Locale }) {
         <p className={styles.role}>{profile.identity.name} · {en ? 'Frontend Engineer' : '프론트엔드 엔지니어'}</p>
         <p className={styles.intro}>{careerIntroduction}</p>
         <div className={styles.links}>
+          <a href={`mailto:${profile.identity.email}`}>Email</a>
           <a href={profile.identity.github} target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href={profile.identity.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
@@ -24,7 +25,7 @@ export default function AboutPage({ locale }: { locale: Locale }) {
 
       <section className={styles.section} id="technical" aria-labelledby="scope-title">
         <h2 id="scope-title">{en ? 'Selected case studies' : '대표 사례'}</h2>
-        <ul className={styles.cases} id="method-title" aria-labelledby="scope-title">
+        <ul className={styles.cases} id="method-title">
           {aboutCases.map(({ id, title, description }) => (
             <li key={id}>
               <h3><a href={localizedPath(locale, `/work/${id}/`)}>{title}</a></h3>
