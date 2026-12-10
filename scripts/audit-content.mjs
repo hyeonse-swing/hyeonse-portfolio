@@ -135,6 +135,7 @@ for (const locale of ['ko', 'en']) {
     ['ETT', 'personal-error-to-test'],
     ['@ihyeon/flow-qa', 'personal-flow-qa'],
     ['FlowQA', 'personal-flow-qa'],
+    ['@ihyeon/demo-video', 'personal-demo-video'],
     ['hds', 'personal-hyeonse-design-system'],
     ['@hyeonse/design-system', 'personal-hyeonse-design-system'],
   ]) {
