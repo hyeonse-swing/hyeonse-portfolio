@@ -1,6 +1,17 @@
 # 개인 프로젝트 소개 근거
 
-2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했다. 2026-11-17의 새 기능은 아래 후속 근거에 따로 정리했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률은 주장하지 않는다. 사이트에서 버전을 언급하는 경우 해당 기능의 시작 버전만 명시한다.
+2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했고, 2026-11-17~20과 2026-12-10 공개본 근거를 상단에 날짜별로 추가했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬·시뮬레이터·CI 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률·물리 기기 검증은 주장하지 않는다.
+
+## 2026-12-10 공개본
+
+| 프로젝트 | 공개본과 소개 근거 |
+| --- | --- |
+| Flow QA | [0.15.3 릴리스](https://github.com/hyeonse-swing/flow-qa/releases/tag/v0.15.3)의 CLI 연결 `rerun`·`--dry-run`, 교차 환경 `journey`, ESM/CJS `.d.ts` API, Linux·macOS·Windows CI([CI 48216249917](https://github.com/hyeonse-swing/flow-qa/actions/runs/48216249917)). Windows는 `e2e@0.22.0` 제약으로 단계별 소스 줄 비교를 제외해 명시. [공개 패키지](https://www.npmjs.com/package/@ihyeon/flow-qa/v/0.15.3) |
+| Browser Error Log | SDK·React·Protocol [0.2.41 릴리스](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.41)의 `@ihyeon/browser-error-log/lite`(6,326 B gzip, `sideEffects: false`), React `"use client"`·`resetKey`, Next.js 16·Vite 8 SSR 소비 검사, 뷰어 오류 참조 복사, iOS 18.6 시뮬레이터 Safari·Android 16 System WebView 에뮬레이터 검증(물리 기기·Android Chrome 미검증). [Prepare CI](https://github.com/hyeonse-swing/browser-error-log/actions/runs/48213990567) · [Publish CI](https://github.com/hyeonse-swing/browser-error-log/actions/runs/48214553714) |
+| Error to Test | [0.5.19 릴리스](https://github.com/hyeonse-swing/error-to-test/releases/tag/v0.5.19)의 0 런타임 의존성, ESM/CJS + TS 4모드, 복사 참조 조회·초안 유지, Chromium 검토 UI E2E 및 Linux·macOS·Windows(한글·공백 경로 포함) CI([CI 48494303516](https://github.com/hyeonse-swing/error-to-test/actions/runs/48494303516)). [공개 패키지](https://www.npmjs.com/package/@ihyeon/error-to-test/v/0.5.19) |
+| Demo Video | [0.4.1 공개 패키지](https://www.npmjs.com/package/@ihyeon/demo-video/v/0.4.1)의 사전 컴파일 `dist/`(`tsx` 런타임 제거, `playwright` 단일 런타임 의존성), ESM/CJS `.d.ts` API, 외부 FFmpeg/FFprobe 자동 탐색(`ffmpeg-static` 포함), Ubuntu·Windows·macOS CI([CI 48214065078](https://github.com/hyeonse-swing/demo-video/actions/runs/48214065078)). 모바일 시뮬레이터 직접 녹화는 범위 밖이며 저장된 여정 클립을 합성. |
+| 리턴 데스크 | [npm 0.4.5](https://www.npmjs.com/package/@ihyeon/return-review-console/v/0.4.5)의 로캘 기반 한·영 기본 언어, 작업공간·검수자별 보류 필터·정렬 복원, SQLite 백업·복구, ESM/CJS `.d.ts` API, Windows Node 22.13 동적 검증([CI 48494299335](https://github.com/hyeonse-swing/return-review-console/actions/runs/48494299335) · [Windows 48495528651](https://github.com/hyeonse-swing/return-review-console/actions/runs/48495528651)). [운영 웹](https://return-desk.hyeonse.dev/) |
+| @ihyeon QA Suite | [qa.hyeonse.dev](https://qa.hyeonse.dev/) 7종 최신 버전 동기화 및 격리된 5개 소비 폴더에서 공개 npm `@latest` 7종 연계를 검증하는 주간 카나리 E2E CI([Canary 48495514739](https://github.com/hyeonse-swing/ihyeon-qa-hub/actions/runs/48495514739)). |
 
 ## 2026-11-20 공개본
 

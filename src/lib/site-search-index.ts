@@ -9,9 +9,10 @@ import { getNotes } from './notes';
 const text = (...parts: (string | undefined)[]) => parts.filter(Boolean).join(' ');
 const projectIdentifiers: Partial<Record<string, readonly string[]>> = {
   'return-review-console': ['return-review-console', '@ihyeon/return-review-console', '리턴 데스크', '리턴데스크'],
-  'browser-error-log': ['browser-error-log', '@ihyeon/browser-error-log', '@ihyeon/browser-error-log-react', '@ihyeon/browser-error-log-protocol'],
+  'browser-error-log': ['browser-error-log', '@ihyeon/browser-error-log', '@ihyeon/browser-error-log/lite', '@ihyeon/browser-error-log-react', '@ihyeon/browser-error-log-protocol'],
   'error-to-test': ['error-to-test', '@ihyeon/error-to-test', 'ETT'],
   'flow-qa': ['flow-qa', '@ihyeon/flow-qa', 'FlowQA'],
+  'demo-video': ['demo-video', '@ihyeon/demo-video', 'DemoVideo'],
   'hyeonse-design-system': ['hds', 'hyeonse-design-system', '@hyeonse/design-system'],
   'yt-music-companion': ['YT Music Companion', '유튜브 뮤직', 'youtube-music-companion-macos'],
 };
@@ -35,7 +36,7 @@ export function buildSearchIndex(locale: Locale): SearchIndex {
   add({ id: 'responsive-lab', title: en ? 'Reflow inside a container' : '너비에 따라 다시 배치', category: 'skill', href: href('/studio/#responsive-lab'), summary: en ? 'Resize a live card to explore CSS container queries.' : '카드 너비를 바꾸며 CSS 컨테이너 쿼리에 따른 배치를 살펴보세요.', content: en ? 'Card width. Compact and wide layouts. React CSS Container Queries.' : '카드 너비. 좁게 넓게. 반응형 컴포넌트. React CSS Container Queries.', keywords: ['CSS', 'React', 'ResizeObserver'], featured: false });
   add({ id: 'async-lab', title: en ? 'Handle a late response' : '늦게 온 응답을 다루기', category: 'skill', href: href('/studio/#async-lab'), summary: en ? 'A local simulation comparing arrival order and latest-request updates.' : '로컬 시뮬레이션으로 도착순 반영과 마지막 요청만 반영하는 동작을 비교해 보세요.', content: en ? 'Request timeline. Slow A, fast B. Ignore stale responses. Reset.' : '요청 타임라인. 느린 A와 빠른 B. 오래된 응답 무시. 초기화.', keywords: ['React', '비동기', 'race condition'], featured: false });
   const toolchain = getToolchainCopy(locale);
-  add({ id: 'toolchain', title: toolchain.title, category: 'tool', href: href('/about/#toolchain'), summary: toolchain.intro, content: text(toolchain.note, ...toolchain.stages.map(stage => text(stage.name, stage.role, stage.input, stage.output, stage.example, stage.handoff))), keywords: ['Browser Error Log', 'Error to Test', 'Flow QA'], featured: false });
+  add({ id: 'toolchain', title: toolchain.title, category: 'tool', href: href('/about/#toolchain'), summary: toolchain.intro, content: text(toolchain.note, ...toolchain.stages.map(stage => text(stage.name, stage.role, stage.input, stage.output, stage.example, stage.handoff))), keywords: ['Browser Error Log', 'Error to Test', 'Flow QA', 'Demo Video', 'QA Suite'], featured: false });
   add({ id: 'performance-evidence', title: en ? 'Results with their measurement conditions' : '측정 조건과 함께 보는 변화', category: 'skill', href: href('/work/swing-home-performance/#performance-evidence'), summary: performanceEvidence.homepage.condition[locale], content: Object.values(performanceEvidence).map(group => text(group.title[locale], group.condition[locale], ...group.metrics.map(metric => `${metric.label[locale]} ${metric.before} ${metric.after} ${metric.unit[locale]}`))).join(' '), keywords: ['Lighthouse', 'Performance', 'WOFF2'], featured: false });
 
   for (const work of works) {
