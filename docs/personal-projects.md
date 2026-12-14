@@ -2,6 +2,28 @@
 
 2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했고, 2026-11-17~20과 2026-12-10 공개본 근거를 상단에 날짜별로 추가했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬·시뮬레이터·CI 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률·물리 기기 검증은 주장하지 않는다.
 
+## 2026-12-14 공개본
+
+| 프로젝트 | 공개본과 소개 근거 |
+| --- | --- |
+| Browser Error Log | SDK·React·Protocol [0.2.43 릴리스](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.43)의 Web Worker 전역 가드(`524/524` 테스트), 엄격 CSP(`strict-dynamic`·nonce) Chromium/WebKit 검증, Webpack 5 프로덕션 번들·트리셰이킹·`"use client"` 보존 검증([Prepare CI 49199601409](https://github.com/hyeonse-swing/browser-error-log/actions/runs/49199601409) · [Publish CI 49200096734](https://github.com/hyeonse-swing/browser-error-log/actions/runs/49200096734)). |
+| Error to Test | [0.5.21 릴리스](https://github.com/hyeonse-swing/error-to-test/releases/tag/v0.5.21)의 10,000건 JSONL 성능·메모리 회귀 테스트, 검토 UI WCAG AA 명도 대비 수정 및 `axe-core` 자동 감사 위반 0건([CI 49199604843](https://github.com/hyeonse-swing/error-to-test/actions/runs/49199604843)). |
+| Flow QA | [0.15.5 릴리스](https://github.com/hyeonse-swing/flow-qa/releases/tag/v0.15.5)의 fail-closed 예상 API 시퀀스 폴백으로 Windows `smoke:steps` 단계별 비교 해소 및 Linux·macOS·Windows CI 전체 통과([CI 49199613999](https://github.com/hyeonse-swing/flow-qa/actions/runs/49199613999)). |
+| Demo Video | [0.5.0 공개 패키지](https://www.npmjs.com/package/@ihyeon/demo-video/v/0.5.0)의 FFmpeg 미설치 환경용 `--format webm` 폴백(CLI·API·스킬) 및 한글/CJK 자막 폰트 폴백([CI 49199618158](https://github.com/hyeonse-swing/demo-video/actions/runs/49199618158)). |
+| 리턴 데스크 | `0.1.x`·`0.2.x`·`0.3.x` SQLite 하위 호환 마이그레이션 회귀 테스트 및 한·영 데스크톱·모바일 16개 화면 `axe-core` WCAG 2.0 A/AA 위반 0건([CI 49199622041](https://github.com/hyeonse-swing/return-review-console/actions/runs/49199622041)). |
+| @ihyeon QA Suite | [qa.hyeonse.dev](https://qa.hyeonse.dev/) 브라우저 전용 Contract Validator(5종 스키마·교차 페어 검증, 100% 로컬 처리) 및 7종 최신 버전 동기화. |
+
+## 2026-12-11 공개본
+
+| 프로젝트 | 공개본과 소개 근거 |
+| --- | --- |
+| Browser Error Log | SDK·React·Protocol [0.2.42 릴리스](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.42)의 CJS `.d.cts` 선언·`typesVersions`·`engines.node >=18`, 신규 `windows-latest` CI, `publint --strict`·`attw`·`pnpm` 엄격 설치 통과([Prepare CI 48728986170](https://github.com/hyeonse-swing/browser-error-log/actions/runs/48728986170) · [Publish CI 48729481312](https://github.com/hyeonse-swing/browser-error-log/actions/runs/48729481312)). |
+| Error to Test | [0.5.20 릴리스](https://github.com/hyeonse-swing/error-to-test/releases/tag/v0.5.20)의 실제 CommonJS 듀얼 빌드(`tsconfig.cjs.json`)·0 런타임 의존성 유지·`publint --strict`·`attw`·`pnpm` 엄격 설치 통과([CI 48728990158](https://github.com/hyeonse-swing/error-to-test/actions/runs/48728990158)). |
+| Flow QA | [0.15.4 릴리스](https://github.com/hyeonse-swing/flow-qa/releases/tag/v0.15.4)의 `sideEffects: false`, `dist/cjs/index.cjs`·86심볼 `.d.cts`, `publint --strict`·`attw`·`pnpm` 엄격 설치 통과([CI 48729002713](https://github.com/hyeonse-swing/flow-qa/actions/runs/48729002713)). |
+| Demo Video | [0.4.2 공개 패키지](https://www.npmjs.com/package/@ihyeon/demo-video/v/0.4.2)의 `sideEffects: false`, `publint --strict`·`attw`·`pnpm` 엄격 설치 통과([CI 48729008525](https://github.com/hyeonse-swing/demo-video/actions/runs/48729008525)). |
+| 리턴 데스크 | [npm 0.4.6](https://www.npmjs.com/package/@ihyeon/return-review-console/v/0.4.6)의 `server/*.{cjs,d.cts}`·`typesVersions`, 6개 진입점 `attw` 통과, `publint --strict`·`pnpm` 엄격 설치 통과([CI 48729013625](https://github.com/hyeonse-swing/return-review-console/actions/runs/48729013625)). |
+| @ihyeon QA Suite | [qa.hyeonse.dev](https://qa.hyeonse.dev/) 7종 최신 버전 동기화 및 `ubuntu-latest` + `windows-latest` 7종 카나리 E2E + `pnpm` 엄격 공존 검증 통과([Canary 48730523806](https://github.com/hyeonse-swing/ihyeon-qa-hub/actions/runs/48730523806)). |
+
 ## 2026-12-10 공개본
 
 | 프로젝트 | 공개본과 소개 근거 |
