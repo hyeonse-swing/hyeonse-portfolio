@@ -58,7 +58,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '선택 케이스 실행, 원본 실행에 연결되는 CLI 실패 재실행(rerun·--dry-run), 웹과 모바일 단계를 한 보고서로 묶는 교차 환경 여정(journey)을 지원해요. 웹 케이스는 외부 에이전트 전달 묶음으로도 내보낼 수 있어요.',
         'flow-qa compare는 단계 정보가 있는 두 보고서에서 마지막으로 함께 성공한 단계와 처음 결과가 갈린 단계를 짚어줘요. 이전 형식의 보고서도 케이스 단위로 비교할 수 있어요.',
       ],
-      verification: 'npm에서 0.15.3을 설치해 합성 반품 승인의 2회 실행 단계 비교(compare)와 실패 케이스만 원본에 연결해 재실행하는 rerun을 확인했어요. Linux·macOS·Windows CI에서 테스트와 패키지 소비를 검증했고, Windows는 e2e 0.22.0 제약으로 단계별 소스 줄 비교를 지원 범위에서 제외해 명시했어요.',
+      verification: 'npm에서 0.15.5를 설치해 합성 반품 승인의 2회 실행 단계 비교(compare)와 실패 케이스만 원본에 연결해 재실행하는 rerun을 확인했어요. Linux·macOS·Windows CI 모두에서 테스트·단계별 비교(smoke:steps)·패키지 소비·publint·attw·pnpm 엄격 설치를 통과했어요.',
       stack: ['TypeScript', 'Node.js', 'e2e', 'Zod'],
       release: 'npm 공개 · CLI·로컬 웹 UI·프로그래밍 API',
       links: [
@@ -85,7 +85,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '뷰어에서 릴리스별 소스맵을 열면 같은 app.js 위치에서 난 오류도 빌드에 맞는 원본 파일과 줄로 따라갈 수 있어요. 전송 측은 Retry-After 대기 반영과 flushWithResult를 지원해요.',
         '자체 호스팅 Node.js 수집기와 뷰어에서 SQLite/JSONL 보관, 프로젝트·종류·기간 필터, 스택 확인을 제공해요. SQLite 로그는 원본을 바꾸지 않고 크기 제한을 둔 내보내기로 옮길 수 있어요.',
       ],
-      verification: '0.2.41 공개 패키지로 합성 React 오류와 릴리스별 소스맵을 Chromium·Firefox·WebKit에서 확인하고, Next.js 16·Vite 8 SSR 소비 검사를 통과했어요. iOS 18.6 시뮬레이터 Safari와 Android 16 System WebView 에뮬레이터에서 수집·오프라인 복구 동일 eventId·pagehide 전송을 검증했으며, 실제 물리 기기와 Android Chrome은 미검증 범위로 남겼어요.',
+      verification: '0.2.43 공개 패키지로 합성 React 오류·릴리스별 소스맵(Chromium·Firefox·WebKit), 엄격 CSP(strict-dynamic·nonce), Web Worker 전역 가드, Next.js 16·Vite 8 SSR·Webpack 5 번들링, Linux·Windows CI·publint·attw·pnpm 엄격 설치를 통과했어요. iOS 18.6 시뮬레이터 Safari와 Android 16 System WebView 에뮬레이터에서 수집·오프라인 복구 동일 eventId·pagehide 전송을 검증했으며, 실제 물리 기기와 Android Chrome은 미검증 범위로 남겼어요.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
       release: 'npm 패키지 3개 공개 · 자체 호스팅 수집기·뷰어',
       links: [
@@ -113,7 +113,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '관측된 오류 묶음을 미선택·차단·검토 준비로 나눠 후보에서 빠진 범위를 확인해요. 검토 준비는 테스트 통과나 서비스 전체 커버리지를 뜻하지 않아요.',
         '검토한 케이스의 Flow QA 결과를 원본 오류에 연결해요. 대상별 결과 이력을 분리해 다른 대상이나 이전 통과가 현재 실패·미실행을 가리지 않도록 해요.',
       ],
-      verification: '0.5.19 공개 설치본에서 같은 이벤트 ID를 가진 두 프로젝트의 합성 기록을 프로젝트별로 분리 조회하고, Chromium 검토 UI E2E·키보드 이동과 Linux·macOS·Windows(한글·공백 경로 포함) CI 검사를 통과했어요.',
+      verification: '0.5.21 공개 설치본에서 같은 이벤트 ID의 프로젝트별 분리 조회, 10,000건 JSONL 성능·메모리 회귀 테스트, Chromium 검토 UI E2E 및 axe-core WCAG 2.0 A/AA(위반 0건), Linux·macOS·Windows(한글·공백 경로 포함) CI, publint·attw·pnpm 엄격 설치를 통과했어요.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
       release: 'npm 공개 · 무의존성 CLI·ESM/CJS API',
       links: [
@@ -135,11 +135,11 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { title: '가벼운 사전 컴파일 런타임', detail: 'TypeScript를 dist/로 사전 컴파일해 tsx 런타임 의존성을 제거하고, playwright 의존성만으로 단독 PR·URL 녹화와 Flow QA 재실행을 모두 처리해요.' },
       ],
       highlights: [
-        'GitHub PR, 웹 URL, 저장된 Flow QA 실행에서 자막과 클릭 강조가 들어간 H.264 MP4를 생성해요. 자막 카드는 Hyeonse Design System의 둥근 모서리 스타일을 사용해요.',
+        'GitHub PR, 웹 URL, 저장된 Flow QA 실행에서 자막과 클릭 강조가 들어간 H.264 MP4를 생성하고, 외부 FFmpeg가 없는 환경에서는 --format webm으로 Playwright 녹화를 바로 내보낼 수 있어요. 자막 카드는 Hyeonse Design System의 둥근 모서리 스타일과 한글/CJK 폰트 폴백을 사용해요.',
         '단일 웹 실행뿐 아니라 여러 환경을 오간 Flow QA 여정(journey) 보고서의 클립을 실행 순서대로 합치고 검증 결과·실패 단계를 자막으로 남겨요.',
         '사전 컴파일된 ESM·CommonJS 프로그래밍 API와 .d.ts 타입 선언, 환경 진단(doctor), Codex 스킬 설치(install-skills)를 함께 제공해요.',
       ],
-      verification: '0.4.1 공개 설치본을 Ubuntu·Windows·macOS CI(Node 22.13~26)에서 검증했어요. 빈 폴더 설치 후 ESM/CJS 로딩, 스킬 설치, Flow QA 재실행과 FFprobe H.264 MP4 출력을 확인했고, 모바일 시뮬레이터 직접 녹화는 범위 밖이며 저장된 클립 합성만 지원해요.',
+      verification: '0.5.0 공개 설치본을 Ubuntu·Windows·macOS CI(Node 22.13~26)에서 검증했어요. 빈 폴더 설치 후 ESM/CJS 로딩, publint·attw·pnpm 엄격 설치, FFmpeg 없는 --format webm 한국어 자막 출력과 FFprobe H.264 MP4 출력을 확인했고, 모바일 시뮬레이터 직접 녹화는 범위 밖이며 저장된 클립 합성만 지원해요.',
       stack: ['TypeScript', 'Node.js', 'Playwright', 'FFmpeg'],
       release: 'npm 공개 · CLI·Node.js API·Codex 스킬',
       links: [
@@ -164,7 +164,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '웹 데모는 합성 데이터로 동작하며 방문자의 브라우저에 기록을 보관해요. 로컬 콘솔은 OS 로캘 기반 한·영 기본 언어, SQLite 승인·재시도 보관과 백업·복구, ESM/CJS 프로그래밍 API를 제공해요.',
         '로컬 QA 예제와 QA Suite 주간 카나리 CI는 Browser Error Log → Error to Test → Flow QA → Demo Video까지 같은 오류와 복구 흐름을 공개 npm 최신본으로 함께 검증해요.',
       ],
-      verification: '공개 웹 데모와 npm 0.4.5 설치본에서 한·영 이력 복사, 새로고침 뒤 보류 필터·정렬 복원, SQLite 동시 최종 결정 중 단건 반영을 확인했어요. Linux·macOS와 Windows(Node 22.13) 공개 패키지 소비 검사도 통과했어요.',
+      verification: '공개 웹 데모와 npm 0.4.6 설치본에서 한·영 이력 복사, 새로고침 뒤 보류 필터·정렬 복원, 0.1.x~0.3.x SQLite 마이그레이션 회귀, 동시 최종 결정 중 단건 반영, 16개 화면 axe-core WCAG 2.0 A/AA(위반 0건)를 확인했어요. Linux·macOS·Windows(Node 22.13) 공개 패키지 소비와 publint·attw·pnpm 엄격 설치도 통과했어요.',
       stack: ['TypeScript', 'React', 'Hyeonse Design System', 'SQLite', 'Playwright'],
       release: '웹 데모 · npm CLI·API · GitHub',
       links: [
@@ -264,7 +264,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'Supports selected-case runs, CLI reruns linked to the original run (rerun and --dry-run), and cross-environment journeys that combine web and mobile steps in one report. Web cases can also be exported as a separate agent handoff bundle.',
         'With step evidence in both reports, flow-qa compare shows the last step that passed in both runs and the first step where their results differed. Older reports still support case-level comparisons.',
       ],
-      verification: 'I installed 0.15.3 from npm and verified two-run step comparison (compare) and linked CLI reruns of failing cases on a synthetic return approval flow. Linux, macOS and Windows CI verified tests and packed installs; Windows explicitly excludes per-step source-line comparison under e2e 0.22.0.',
+      verification: 'I installed 0.15.5 from npm and verified two-run step comparison (compare) and linked CLI reruns of failing cases on a synthetic return approval flow. Linux, macOS and Windows CI all passed tests, per-step comparison (smoke:steps), packed installs, publint, attw and strict pnpm isolation.',
       stack: ['TypeScript', 'Node.js', 'e2e', 'Zod'],
       release: 'Published on npm · CLI, local web UI and programmatic API',
       links: [
@@ -291,7 +291,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'The viewer opens a source map for each release so errors at the same app.js position trace to build-specific original lines. Delivery also supports Retry-After backoff and flushWithResult.',
         'A self-hosted Node.js collector and viewer provide SQLite/JSONL storage, project/type/date filters and stack inspection. SQLite logs can be exported with a size limit without changing the source database.',
       ],
-      verification: 'With published 0.2.41 packages, I verified synthetic React errors and per-release source maps across Chromium, Firefox and WebKit, plus Next.js 16 and Vite 8 SSR consumer checks. Capture, offline-to-online same eventId delivery and pagehide sending were verified on iOS 18.6 Simulator Safari and an Android 16 System WebView emulator; physical devices and Android Chrome remain unverified.',
+      verification: 'With published 0.2.43 packages, I verified synthetic React errors and per-release source maps (Chromium, Firefox, WebKit), strict CSP (strict-dynamic and nonce), Web Worker guards, Next.js 16, Vite 8 SSR, Webpack 5 bundling, Linux/Windows CI, publint, attw and strict pnpm checks. Capture, offline-to-online same eventId delivery and pagehide sending were verified on iOS 18.6 Simulator Safari and an Android 16 System WebView emulator; physical devices and Android Chrome remain unverified.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
       release: 'Three npm packages · Self-hosted collector and viewer',
       links: [
@@ -319,7 +319,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'Lists every observed error group as unselected, blocked, or review-ready, so excluded groups remain visible. Review-ready does not mean a test passed or that production coverage is complete.',
         'Links reviewed Flow QA results back to source error groups, separating targets by identity so another target or an earlier pass cannot mask a current failure or unrun case.',
       ],
-      verification: 'With published 0.5.19 installs, I verified per-project lookup across two projects sharing an event ID, Chromium review UI E2E and keyboard checks, and Linux, macOS and Windows CI (including Korean and space paths).',
+      verification: 'With published 0.5.21 installs, I verified per-project lookup across two projects sharing an event ID, a 10,000-event JSONL performance/memory regression test, Chromium review UI E2E with axe-core WCAG 2.0 A/AA (0 violations), Linux, macOS and Windows CI (including Korean and space paths), plus publint, attw and strict pnpm checks.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
       release: 'Published on npm · Zero-dependency CLI and ESM/CJS API',
       links: [
@@ -341,11 +341,11 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { title: 'Precompiled lightweight runtime', detail: 'Precompiling TypeScript into dist/ removes the tsx runtime dependency so standalone PR/URL recording and Flow QA replay run with only playwright at runtime.' },
       ],
       highlights: [
-        'Generates H.264 MP4 recordings with captions and click highlights from a GitHub PR, web URL or saved Flow QA run, styling caption cards with Hyeonse Design System radii.',
+        'Generates H.264 MP4 recordings with captions and click highlights from a GitHub PR, web URL or saved Flow QA run, plus a --format webm fallback when external FFmpeg is absent. Caption cards use Hyeonse Design System radii and CJK font fallbacks.',
         'Replays both single-web Flow QA runs and multi-environment journey reports, stitching embedded clips in execution order with pass/fail step captions.',
         'Ships typed ESM and CommonJS programmatic APIs, environment diagnostics (doctor) and Codex skill installation (install-skills).',
       ],
-      verification: 'Verified published 0.4.1 installs in Ubuntu, Windows and macOS CI (Node 22.13–26), covering fresh installs, ESM/CJS loading, skill installation, Flow QA replay and FFprobe H.264 MP4 output. Direct mobile simulator recording is out of scope; it stitches saved journey clips.',
+      verification: 'Verified published 0.5.0 installs in Ubuntu, Windows and macOS CI (Node 22.13–26), covering fresh installs, ESM/CJS loading, publint, attw, strict pnpm isolation, FFmpeg-free --format webm Korean caption output and FFprobe H.264 MP4 output. Direct mobile simulator recording is out of scope; it stitches saved journey clips.',
       stack: ['TypeScript', 'Node.js', 'Playwright', 'FFmpeg'],
       release: 'Published on npm · CLI, Node.js API and Codex skills',
       links: [
@@ -370,7 +370,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'The web demo runs on synthetic data and keeps history in the visitor’s browser. The local console adds locale-based EN/KO defaults, SQLite approval and replay storage with backup/restore, and typed ESM/CJS programmatic APIs.',
         'The local QA example and the QA Suite weekly canary CI verify the end-to-end flow across published npm latest packages: Browser Error Log → Error to Test → Flow QA → Demo Video.',
       ],
-      verification: 'Verified Korean and English history copy, hold-queue filter restoration after reload and single-winner concurrent SQLite approvals across the public demo and npm 0.4.5. Published package consumer checks also passed on Linux, macOS and Windows (Node 22.13).',
+      verification: 'Verified Korean and English history copy, hold-queue filter restoration after reload, legacy 0.1.x–0.3.x SQLite migration regressions, single-winner concurrent approvals and axe-core WCAG 2.0 A/AA (0 violations across 16 views) across the public demo and npm 0.4.6, plus Linux, macOS and Windows (Node 22.13) publint, attw and strict pnpm checks.',
       stack: ['TypeScript', 'React', 'Hyeonse Design System', 'SQLite', 'Playwright'],
       release: 'Web demo · npm CLI and API · GitHub',
       links: [
