@@ -2,6 +2,13 @@
 
 2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했고, 2026-11-17~20과 2026-12-10 공개본 근거를 상단에 날짜별로 추가했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬·시뮬레이터·CI 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률·물리 기기 검증은 주장하지 않는다.
 
+## 2026-12-17 공개본
+
+| 프로젝트 | 공개본과 소개 근거 |
+| --- | --- |
+| QA MCP | [@ihyeon/qa-mcp 0.1.0](https://www.npmjs.com/package/@ihyeon/qa-mcp/v/0.1.0) · [v0.1.0 릴리스](https://github.com/hyeonse-swing/qa-mcp/releases/tag/v0.1.0): 로컬 stdio MCP 서버(도구 6종 + `qa://workspace/runs`), `--workspace` realpath 경로 샌드박스, 선택 `peerDependencies` 지연 로드, `doctor`/`init-config` CLI. 빈 캐시 npm·strict 격리 `pnpm@10` 공개 설치에서 ESM/CJS 22개 심볼 및 실제 stdio MCP 핸드셰이크, Ubuntu(Node 22/24/26)·macOS·Windows CI([CI 49975328457](https://github.com/hyeonse-swing/qa-mcp/actions/runs/49975328457)), `publint --strict`·`attw` 통과. |
+| @ihyeon QA Suite | [qa.hyeonse.dev](https://qa.hyeonse.dev/) 8종 패키지 매트릭스(`@ihyeon/qa-mcp@0.1.0` 포함)·Stack Builder MCP 옵션·8종 strict 격리 `pnpm@10` 카나리 검증 동기화. |
+
 ## 2026-12-14 공개본
 
 | 프로젝트 | 공개본과 소개 근거 |

@@ -177,6 +177,31 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
     },
     {
+      id: 'qa-mcp',
+      name: 'QA MCP',
+      category: 'AI AGENT MCP SERVER',
+      summary: 'Claude Code·Codex·Antigravity 같은 AI 코딩 에이전트가 @ihyeon QA 도구 6종을 워크스페이스 샌드박스 안에서 표준 MCP stdio로 호출하는 로컬 서버예요.',
+      problem: 'AI 에이전트가 여러 QA CLI를 셸 인자로 직접 조합하면 OS별 쿼팅 오류나 워크스페이스 바깥 경로 접근 위험이 생기기 쉬웠어요.',
+      decisions: [
+        { title: '최소 의존성과 선택 피어 지연 로드', detail: '런타임 의존성은 @modelcontextprotocol/sdk와 zod 두 개만 설치하고, 기존 @ihyeon QA 패키지는 선택 peerDependencies로 필요할 때만 워크스페이스에서 로드해요.' },
+        { title: '경로 샌드박스와 검토 게이트 보존', detail: '모든 입출력 경로를 --workspace 기준 realpath로 검증해 상위 경로 탈출과 심볼릭 링크 우회를 차단하고, Error to Test의 사람 검토 게이트를 그대로 유지해요.' },
+      ],
+      highlights: [
+        '내장 계약 검증(qa_validate_contract, 0 선택 피어), 오류 분석·추적(qa_analyze_errors·qa_trace_error), Flow QA 실행·연결 재실행·비교(qa_run_flow·qa_compare_runs), 영상 리플레이(qa_record_replay)와 읽기 전용 qa://workspace/runs 리소스를 제공해요.',
+        'qa-mcp doctor로 워크스페이스와 설치된 선택 피어를 점검하고, qa-mcp init-config로 Claude·Codex·Antigravity용 설정 스니펫을 바로 생성해요.',
+        '자식 프로세스 실행 전 시크릿·토큰 환경변수를 제거하며 ESM·CommonJS·.d.ts 듀얼 빌드를 함께 제공해요.',
+      ],
+      verification: '공개 npm 0.1.0 빈 캐시 설치와 strict 격리 pnpm@10에서 ESM·CJS 22개 심볼, CLI, 실제 stdio MCP 6개 도구 핸드셰이크를 확인했어요. 로컬 실제 @ihyeon 패키지로 Chromium 실패→연결 재실행 통과→단계 비교와 Ubuntu(Node 22/24/26)·macOS·Windows CI, publint --strict·attw를 통과했어요.',
+      stack: ['TypeScript', 'Node.js', 'MCP', 'Zod'],
+      release: 'npm 공개 · 로컬 stdio MCP 서버·CLI·API',
+      links: [
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
+        { label: 'GitHub', href: 'https://github.com/hyeonse-swing/qa-mcp' },
+        { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/qa-mcp' },
+        { label: 'v0.1.0 릴리스', href: 'https://github.com/hyeonse-swing/qa-mcp/releases/tag/v0.1.0' },
+      ],
+    },
+    {
       id: 'hovershot',
       name: 'HoverShot',
       category: 'NATIVE DESKTOP APP',
@@ -380,6 +405,31 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'QA example', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md' },
         { label: 'Case with execution evidence', href: '/en/notes/return-desk-approval-regression/' },
+      ],
+    },
+    {
+      id: 'qa-mcp',
+      name: 'QA MCP',
+      category: 'AI AGENT MCP SERVER',
+      summary: 'A local-first stdio MCP server exposing six @ihyeon QA tools inside a workspace sandbox for Claude Code, Codex and Antigravity.',
+      problem: 'Asking AI coding agents to stitch CLI flags across multiple QA tools invites shell-quoting bugs and unintended file access outside the active workspace.',
+      decisions: [
+        { title: 'Minimal runtime with lazy optional peers', detail: 'Installs only @modelcontextprotocol/sdk and zod at runtime; existing @ihyeon QA packages are optional peerDependencies loaded lazily from the workspace.' },
+        { title: 'Workspace realpath sandbox and review gate', detail: 'Every input and output path is verified against --workspace via realpath to block traversal and symlink escapes, while keeping the Error to Test human review gate intact.' },
+      ],
+      highlights: [
+        'Exposes built-in contract validation (qa_validate_contract, zero optional peers), error analysis/trace (qa_analyze_errors, qa_trace_error), Flow QA run/linked rerun/compare (qa_run_flow, qa_compare_runs), replay recording (qa_record_replay) and the read-only qa://workspace/runs resource.',
+        'Ships qa-mcp doctor to inspect workspace and optional peers, plus qa-mcp init-config to print ready-to-use snippets for Claude, Codex and Antigravity.',
+        'Strips secret/token environment variables before spawning child processes and provides dual ESM/CJS builds with .d.ts declarations.',
+      ],
+      verification: 'Verified fresh empty-cache npm 0.1.0 and strict isolated pnpm@10 installs (22 ESM/CJS exports, CLI, and live stdio MCP handshake across 6 tools), local end-to-end integration with real @ihyeon packages (Chromium fail → linked rerun pass → step diff), plus Ubuntu (Node 22/24/26), macOS and Windows CI, publint --strict and attw.',
+      stack: ['TypeScript', 'Node.js', 'MCP', 'Zod'],
+      release: 'Published on npm · Local stdio MCP server, CLI and API',
+      links: [
+        { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
+        { label: 'GitHub', href: 'https://github.com/hyeonse-swing/qa-mcp' },
+        { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/qa-mcp' },
+        { label: 'v0.1.0 release', href: 'https://github.com/hyeonse-swing/qa-mcp/releases/tag/v0.1.0' },
       ],
     },
     {
