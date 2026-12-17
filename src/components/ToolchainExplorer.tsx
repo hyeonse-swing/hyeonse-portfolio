@@ -54,7 +54,7 @@ export default function ToolchainExplorer({ locale }: { locale: Locale }) {
       {locale === 'en' ? 'Follow one captured error through a reviewed case and two runs ↗' : '오류 하나가 검토 케이스와 두 실행으로 이어진 사례 보기 ↗'}
     </a></p>
     <p className={styles.note}><a href={locale === 'en' ? 'https://qa.hyeonse.dev/' : 'https://qa.hyeonse.dev/?lang=ko'} target="_blank" rel="noreferrer">
-      {locale === 'en' ? 'Explore all 8 packages (including @ihyeon/qa-mcp) and the browser-only Contract Validator on @ihyeon QA Suite ↗' : '@ihyeon QA Suite에서 8종 패키지(@ihyeon/qa-mcp 포함) 구성과 브라우저 전용 Contract Validator 보기 ↗'}
+      {locale === 'en' ? 'Explore all 10 packages (including QA MCP, Perf Median & WebView Bridge Mock), the Chrome MV3 extension, and the Contract Validator on @ihyeon QA Suite ↗' : '@ihyeon QA Suite에서 10종 패키지(QA MCP·Perf Median·WebView Bridge Mock 포함)·Chrome MV3 확장과 Contract Validator 보기 ↗'}
     </a></p>
   </details>;
 }
