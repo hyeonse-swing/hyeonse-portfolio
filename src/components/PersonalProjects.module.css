@@ -1,7 +1,7 @@
 .overview { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(24px * var(--space-factor)); }
 .card { display: flex; flex-direction: column; min-width: 0; padding: calc(28px * var(--space-factor)); border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--paper); box-shadow: 0 3px 12px color-mix(in srgb, light-dark(var(--ink), var(--inverse-ink)) 8%, transparent); }
 .index { color: var(--accent-text); font-size: 10px; font-weight: 650; line-height: 1.6; letter-spacing: .04em; }
-.card h3, .detail h3 { font-size: clamp(23px, 2.3vw, 30px); font-weight: 550; line-height: 1.4; letter-spacing: -.05em; overflow-wrap: anywhere; }
+.card h3, .detailIntro :is(h3, h4) { font-size: clamp(23px, 2.3vw, 30px); font-weight: 550; line-height: 1.4; letter-spacing: -.05em; overflow-wrap: anywhere; }
 .card h3 { margin-top: 24px; }
 .summary, .detailIntro p { font-size: 14px; line-height: 1.9; letter-spacing: -.02em; }
 .summary { margin-top: 16px; }
@@ -17,7 +17,7 @@
 .details { border-top: 1px solid var(--line); }
 .detail { padding: calc(26px * var(--space-factor)) 0; border-bottom: 1px solid var(--line); scroll-margin-top: 36px; }
 .detailIntro { display: grid; grid-template-columns: minmax(180px, .75fr) minmax(0, 1.4fr) minmax(165px, .6fr); gap: 18px 32px; align-items: start; }
-.detail h3 { font-size: clamp(22px, 2vw, 27px); line-height: 1.4; }
+.detailIntro :is(h3, h4) { font-size: clamp(22px, 2vw, 27px); line-height: 1.4; }
 .detailIntro p { color: var(--muted); line-height: 1.75; margin: 0; }
 .detailIntro .links { justify-content: flex-end; gap: 2px 18px; }
 .expand { margin-top: 14px; }
@@ -30,11 +30,11 @@
 @media (prefers-reduced-motion: reduce) { .expandIcon { transition: none; } }
 .detailBody { max-width: 940px; padding: 12px 0 8px; }
 .problem { margin-bottom: 22px; }
-.problem h4, .verification h4 { font-size: 14px; font-weight: 650; line-height: 1.6; }
+.problem :is(h4, h5), .verification :is(h4, h5) { font-size: 14px; font-weight: 650; line-height: 1.6; }
 .problem p { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.85; }
 .decisions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 30px; margin-top: 24px; }
 .decisions>div { border-top: 1px solid var(--line); padding-top: 16px; }
-.decisions h4 { font-size: 15px; line-height: 1.6; letter-spacing: -.025em; font-weight: 650; margin-bottom: 8px; word-break: keep-all; }
+.decisions :is(h4, h5) { font-size: 15px; line-height: 1.6; letter-spacing: -.025em; font-weight: 650; margin-bottom: 8px; word-break: keep-all; }
 .decisions p, .verification p { color: var(--muted); font-size: 14px; line-height: 1.85; }
 .verification { background: var(--surface); border-radius: var(--radius-control); padding: 18px 20px; margin-top: 24px; }
 .verification p { margin-top: 8px; }

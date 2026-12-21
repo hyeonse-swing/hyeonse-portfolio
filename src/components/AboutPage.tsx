@@ -9,6 +9,8 @@ export default function AboutPage({ locale }: { locale: Locale }) {
   const { profile, careerIntroduction, aboutCases, publicWork } = getPortfolio(locale);
   const en = locale === 'en';
   const personalProjects = getPersonalProjects(locale);
+  const webViewProjects = personalProjects.filter(project => project.id === 'webview-bridge-mock' || project.id === 'webview-qa-shell');
+  const otherTools = personalProjects.filter(project => !isHobbyProject(project.id) && !webViewProjects.includes(project));
 
   return (
     <article className={styles.page} id="top">
@@ -37,9 +39,13 @@ export default function AboutPage({ locale }: { locale: Locale }) {
 
       <section className={styles.section} id="personal-projects" aria-labelledby="personal-projects-title">
         <h2 id="personal-projects-title">{en ? 'Tools I build' : '직접 만든 도구'}</h2>
-        <PersonalProjects locale={locale} projects={personalProjects.filter(project => !isHobbyProject(project.id))} detailed />
+        <PersonalProjects locale={locale} projects={otherTools} detailed />
+        <section aria-labelledby="webview-qa-title">
+          <h3 className={styles.subheading} id="webview-qa-title">WebView QA</h3>
+          <PersonalProjects locale={locale} projects={webViewProjects} detailed nested />
+        </section>
         <ToolchainExplorer locale={locale} />
-        <h3 className={styles.subheading} id="public-title">{en ? 'More tools and open source' : '다른 도구와 오픈소스 기여'}</h3>
+        <h3 className={styles.subheading} id="public-title">{en ? 'Open-source contributions' : '오픈소스 기여'}</h3>
         <ul className={styles.publicWork}>
           {publicWork.map(work => (
             <li key={work.title}>

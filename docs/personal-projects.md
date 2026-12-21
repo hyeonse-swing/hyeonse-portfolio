@@ -2,7 +2,22 @@
 
 2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했고, 2026-11-17~20과 2026-12-10 공개본 근거를 상단에 날짜별로 추가했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬·시뮬레이터·CI 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률·물리 기기 검증은 주장하지 않는다.
 
-## 2026-12-21 공개본
+## 2026-12-21 후속 배포와 확인
+
+| 프로젝트 | 공개본과 소개 근거 |
+| --- | --- |
+| WebView QA Shell | [npm 0.1.5](https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.5) · [v0.1.5 릴리스](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.5). 런타임 의존성 없는 CLI로 소스·잠금 파일을 생성한다. `npx @ihyeon/webview-qa-shell@0.1.5 init qa-shell`을 실행한 뒤 생성한 폴더에서 `pnpm install --frozen-lockfile`, `pnpm run doctor`를 실행한다. iOS·Android 실행은 각 플랫폼 SDK와 시뮬레이터 또는 에뮬레이터가 필요하다. |
+| WebView QA Shell · 네이티브 및 웹 검증 | [v0.1.4 릴리스](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.4). iOS 18.6 시뮬레이터와 Android 16 에뮬레이터에서 합성 URL의 503을 같은 주소의 200으로 복구했다. Chromium에서 쿠키 판정과 IndexedDB 중단 후 계속 진행을 검증했고 CLI와 앱의 URL 처리를 대조했다. |
+| WebView Bridge Mock | [v0.1.3 릴리스](https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.3). 초기화·시나리오 전환 실패 후 상태 보존, Playwright 타입 호환, 브라우저 세 엔진의 성공·취소·시간 초과 모의 응답을 확인했다. |
+| QA MCP | [v0.3.2 릴리스](https://github.com/hyeonse-swing/qa-mcp/releases/tag/v0.3.2). 미검사 세 건을 해결에서 제외했고, HTTP 404와 지원하지 않는 예산 키를 거절했다. |
+| Perf Median | [v0.1.3 릴리스](https://github.com/hyeonse-swing/perf-median/releases/tag/v0.1.3). 예산 키 오타의 거절과 수정 제안, 정상 통과와 제한 초과를 확인했다. |
+| A11y Gate | [v0.1.1 릴리스](https://github.com/hyeonse-swing/a11y-gate/releases/tag/v0.1.1). HTTP 404를 차단하고 미검사 세 건을 별도로 집계했다. 실제 위반 수정 뒤에는 네 건이 해결로 표시됐다. |
+| Flow QA | [v0.16.1 릴리스](https://github.com/hyeonse-swing/flow-qa/releases/tag/v0.16.1). 제한을 넘긴 한글 케이스 제목을 사전에 거절했다. 실패한 C1만 다시 실행하고 원본과 비교했다. |
+| Browser Error Log | [SDK 0.2.45](https://www.npmjs.com/package/@ihyeon/browser-error-log/v/0.2.45) · [React 0.2.45](https://www.npmjs.com/package/@ihyeon/browser-error-log-react/v/0.2.45) · [Protocol 0.2.45](https://www.npmjs.com/package/@ihyeon/browser-error-log-protocol/v/0.2.45). SDK 전체판·경량판의 브라우저와 Worker 8개 조합에서 503 뒤 같은 ID로 재전송해 204를 받았고, React 18.3.1에서 대체 화면과 전송 ID를 대조했다. |
+| Error to Test | [0.5.23](https://www.npmjs.com/package/@ihyeon/error-to-test/v/0.5.23). 4천·1만 건 입력의 ID를 보존했고 검토 시나리오의 Chromium 결과를 원본 오류 두 건에 연결했다. |
+| @ihyeon QA Suite | [QA Hub](https://qa.hyeonse.dev/) 카탈로그의 npm 패키지 12종에는 Shell 생성 CLI가 한 번 포함된다. 브라우저에서 앱 메시지와 예외 응답을 모의할 때는 Bridge Mock, 네이티브 WebView에서 실제 화면과 로드 복구를 점검할 때는 Shell을 사용한다. |
+
+## 2026-12-21 이전 공개본과 검증
 
 | 프로젝트 | 공개본과 소개 근거 |
 | --- | --- |
