@@ -2,6 +2,17 @@
 
 2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했고, 2026-11-17~20과 2026-12-10 공개본 근거를 상단에 날짜별로 추가했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬·시뮬레이터·CI 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률·물리 기기 검증은 주장하지 않는다.
 
+## 2026-12-21 공개본
+
+| 프로젝트 | 공개본과 소개 근거 |
+| --- | --- |
+| QA MCP | [@ihyeon/qa-mcp 0.2.0](https://www.npmjs.com/package/@ihyeon/qa-mcp/v/0.2.0) · [v0.2.0 릴리스](https://github.com/hyeonse-swing/qa-mcp/releases/tag/v0.2.0): MCP 도구 8종(`qa_measure_perf`·`qa_check_bridge_timeline` 추가), 계약 스키마 9종·교차 페어 4종, 선택 피어 6종, 8개 클라이언트 `init-config`, 51회 동시 stdio 소크, OIDC Sigstore provenance 적용([CI 50704146138](https://github.com/hyeonse-swing/qa-mcp/actions/runs/50704146138)). |
+| Perf Median | [@ihyeon/perf-median 0.1.2](https://www.npmjs.com/package/@ihyeon/perf-median/v/0.1.2) · [v0.1.2 릴리스](https://github.com/hyeonse-swing/perf-median/releases/tag/v0.1.2): Playwright Chromium 캐시 자동 탐색 폴백, 라이트/다크 HTML 리포트 실 Chrome Lighthouse 접근성 100/100, `--serve`/`--cmd` 프로세스 트리 정리 및 멀티-런 E2E, OIDC Sigstore provenance 적용([CI 50229141748](https://github.com/hyeonse-swing/perf-median/actions/runs/50229141748)). |
+| WebView Bridge Mock | [@ihyeon/webview-bridge-mock 0.1.2](https://www.npmjs.com/package/@ihyeon/webview-bridge-mock/v/0.1.2) · [v0.1.2 릴리스](https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.2): 실 Apple WebKit·Chromium·Firefox 3엔진 Playwright E2E + 라이트/다크 `axe-core` 위반 0건, RN WebView `document`/`window` 패리티, O(1) 링버퍼(1,500건 회귀), 0 deps, OIDC Sigstore provenance 적용([CI 50229137549](https://github.com/hyeonse-swing/webview-bridge-mock/actions/runs/50229137549)). |
+| QA DevTools Extension | [v0.1.2 Chrome·Firefox MV3 릴리스](https://github.com/hyeonse-swing/qa-devtools-extension/releases/tag/v0.1.2): Chromium MV3 + Firefox MV3(`gecko`) 듀얼 빌드·`.zip`·`SHA256SUMS`, 16/48/128px PNG 아이콘, Shadow DOM·SPA·폼 컨트롤·500스텝/200오류 링버퍼, Chromium·Firefox 양 브라우저 E2E 및 `axe-core` 위반 0건([CI 50229133515](https://github.com/hyeonse-swing/qa-devtools-extension/actions/runs/50229133515)). |
+| QA Action | [hyeonse-swing/qa-action v1.0.0 (`@v1`)](https://github.com/hyeonse-swing/qa-action/releases/tag/v1.0.0): `uses: hyeonse-swing/qa-action@v1` 0-의존성 Composite Action(`flow-qa` → 실패 시 `demo-video` MP4/WebM 자동 폴백 → `perf-median` → Step Summary + `<!-- ihyeon-qa-action -->` 멱등 PR 코멘트). Ubuntu·macOS·Windows 테스트 및 `uses: ./` 셀프테스트 CI 통과([CI 50703997786](https://github.com/hyeonse-swing/qa-action/actions/runs/50703997786)). |
+| @ihyeon QA Suite | [qa.hyeonse.dev](https://qa.hyeonse.dev/) 10종 npm(10/10 OIDC provenance) + Chrome·Firefox MV3 + `qa-action@v1` 동기화, 8종 스키마·4종 교차 페어 계약 검증기 및 Ubuntu+Windows 10종 주간 카나리 E2E([Canary 50221438048](https://github.com/hyeonse-swing/ihyeon-qa-hub/actions/runs/50221438048)) 통과. |
+
 ## 2026-12-17 공개본
 
 | 프로젝트 | 공개본과 소개 근거 |
