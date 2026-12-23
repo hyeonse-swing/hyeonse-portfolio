@@ -28,6 +28,7 @@ export default function NotePage({ note, relatedNotes = [] }: { note: Note; rela
     <div className={styles.prose}>
       <ReactMarkdown remarkPlugins={[remarkGfm]} skipHtml components={{
         h1: ({ children }) => <h2>{children}</h2>,
+        pre: ({ children }) => <pre tabIndex={0}>{children}</pre>,
         a: ({ href, children, title }) => <a href={href} title={title} {...(/^https?:\/\//.test(href ?? '') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{children}</a>,
         table: ({ children }) => <div className={styles.tableScroll}><table>{children}</table></div>,
       }}>{note.body}</ReactMarkdown>

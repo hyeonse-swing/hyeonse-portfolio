@@ -2,6 +2,18 @@
 
 2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했고, 2026-11-17~20과 2026-12-10 공개본 근거를 상단에 날짜별로 추가했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬·시뮬레이터·CI 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률·물리 기기 검증은 주장하지 않는다.
 
+## 2026-12-23 버전과 작업 흐름
+
+| 프로젝트 | 현재 설치본과 달라진 동작 |
+| --- | --- |
+| Browser Error Log | [SDK](https://www.npmjs.com/package/@ihyeon/browser-error-log/v/0.2.46) · [React](https://www.npmjs.com/package/@ihyeon/browser-error-log-react/v/0.2.46) · [Protocol](https://www.npmjs.com/package/@ihyeon/browser-error-log-protocol/v/0.2.46). SDK는 전송 전 삭제한 React 컴포넌트 스택을 제외하고 연속 전송 호출 사이에 추가된 이벤트도 처리한다. |
+| Error to Test | [npm 0.5.24](https://www.npmjs.com/package/@ihyeon/error-to-test/v/0.5.24). Flow QA가 사용할 최종 케이스 제목의 길이를 실행 준비 단계에서 확인한다. |
+| Demo Video | [npm 0.5.1](https://www.npmjs.com/package/@ihyeon/demo-video/v/0.5.1). 저장한 Flow QA 실행을 재생할 때 화면에 표시된 텍스트를 기준으로 확인한다. |
+| 리턴 데스크 | [npm 0.4.7](https://www.npmjs.com/package/@ihyeon/return-review-console/v/0.4.7). 이전 형식의 SQLite 데이터를 마이그레이션 전에 백업할 수 있다. |
+| QA MCP · Perf Median · A11y Gate | [QA MCP 0.3.4](https://www.npmjs.com/package/@ihyeon/qa-mcp/v/0.3.4) · [Perf Median 0.1.4](https://www.npmjs.com/package/@ihyeon/perf-median/v/0.1.4) · [A11y Gate 0.1.2](https://www.npmjs.com/package/@ihyeon/a11y-gate/v/0.1.2). 예산에 필요한 측정값이 없으면 통과를 보류하고, 접근성 비교에서는 실행하지 않은 규칙을 미검사로 구분한다. |
+| WebView QA Shell | [npm 0.1.6](https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.6) · [v0.1.6 릴리스](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.6). 앱 입력과 시작 명령에 같은 URL 검증을 적용한다. |
+| QA Suite · 포트폴리오 | [QA Hub](https://qa.hyeonse.dev/?lang=ko#builder)에서 선택한 패키지가 모두 지원하는 Node 버전과 실행 순서를 안내한다. 검증기와 웹뷰 섹션 공유 링크를 바로 열 수 있고, 좁은 화면과 키보드로 코드 예시를 읽을 수 있다. |
+
 ## 2026-12-21 후속 배포와 확인
 
 | 프로젝트 | 공개본과 소개 근거 |
