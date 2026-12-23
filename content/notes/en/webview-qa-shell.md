@@ -39,7 +39,7 @@ On the v0.1.4 release candidate, Retry took a test URL from HTTP 503 to 200 in a
 As of v0.1.5, a CLI with zero runtime dependencies creates a folder with the shell source and lockfile.
 
 ```sh
-npx @ihyeon/webview-qa-shell@0.1.6 init qa-shell
+npx @ihyeon/webview-qa-shell@0.1.7 init qa-shell
 cd qa-shell
 pnpm install --frozen-lockfile
 pnpm run doctor
@@ -49,6 +49,6 @@ In the generated project, use `pnpm launch:ios <url>` or `pnpm launch:android <u
 
 Use [WebView Bridge Mock](/en/about/#webview-bridge-mock) to simulate app messages and success, cancellation or timeout responses in a browser or Playwright. Use the Shell to check safe areas, navigation and load recovery in a native WebView.
 
-- [npm 0.1.6](https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.6)
-- [v0.1.6 release](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.6)
+- [npm 0.1.7](https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.7)
+- [v0.1.7 release](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.7)
 - [Platform requirements in the README](https://github.com/hyeonse-swing/webview-qa-shell/tree/v0.1.5#readme)

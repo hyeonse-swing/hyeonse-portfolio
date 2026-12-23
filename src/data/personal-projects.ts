@@ -87,7 +87,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.2.43 공개 패키지로 합성 React 오류·릴리스별 소스맵(Chromium·Firefox·WebKit), 엄격 CSP(strict-dynamic·nonce), Web Worker 전역 가드, Next.js 16·Vite 8 SSR·Webpack 5 번들링, Linux·Windows CI·publint·attw·pnpm 엄격 설치를 통과했어요. iOS 18.6 시뮬레이터 Safari와 Android 16 System WebView 에뮬레이터에서 수집·오프라인 복구 동일 eventId·pagehide 전송을 검증했으며, 실제 물리 기기와 Android Chrome은 미검증 범위로 남겼어요. 0.2.45에서는 SDK 전체판과 경량판의 브라우저·Worker 8개 조합에서 503 후 같은 이벤트 ID로 다시 보내 204를 받았어요. React 18.3.1 개발 모드에서 대체 화면과 전송 이벤트 ID도 일치했어요.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
-      release: 'npm 0.2.46 · SDK·React·Protocol · 자체 수집기·뷰어',
+      release: 'npm 0.2.47 · SDK·React·Protocol · 자체 수집기·뷰어',
       links: [
         { label: '오류 뷰어', href: 'https://hyeonse-swing.github.io/browser-error-log/' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
@@ -115,7 +115,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.5.21 공개 설치본에서 같은 이벤트 ID의 프로젝트별 분리 조회, 10,000건 JSONL 성능·메모리 회귀 테스트, Chromium 검토 UI E2E 및 axe-core WCAG 2.0 A/AA(위반 0건), Linux·macOS·Windows(한글·공백 경로 포함) CI, publint·attw·pnpm 엄격 설치를 통과했어요. 0.5.23 공개 설치본에서는 4천·1만 건 입력의 ID 보존을 확인했고, 검토를 마친 시나리오의 Chromium 결과를 원본 오류 두 건에 연결했어요.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
-      release: 'npm 0.5.24 · 무의존성 CLI·ESM/CJS API',
+      release: 'npm 0.5.25 · 무의존성 CLI·ESM/CJS API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/error-to-test' },
@@ -263,14 +263,14 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       highlights: [
         'Edge와 Safe 모드를 바꾸며 화면 여백을 확인하고, 연결 오류나 HTTP 503 뒤에는 Retry로 같은 주소를 다시 열 수 있어요.',
-        'npx @ihyeon/webview-qa-shell@0.1.6 init qa-shell로 시작해요. 설치와 iOS·Android 실행 명령은 프로젝트 기록에 정리했어요.',
+        'npx @ihyeon/webview-qa-shell@0.1.7 init qa-shell로 시작해요. 설치와 iOS·Android 실행 명령은 프로젝트 기록에 정리했어요.',
       ],
       verification: 'v0.1.4 배포 후보는 iOS 18.6 시뮬레이터와 Android 16 에뮬레이터에서 같은 시험 URL을 Retry해 503에서 200으로 복구했어요. 쿠키 저장 판정, IndexedDB 중단 후 다음 검사 진행, CLI와 앱의 URL 처리 일치도 확인했어요. v0.1.5에서 npm 프로젝트 생성 CLI를 제공했어요.',
       stack: ['React Native', 'Expo', 'TypeScript', 'WebView'],
-      release: 'npm 0.1.6 프로젝트 생성 CLI · GitHub 소스 릴리스',
+      release: 'npm 0.1.7 프로젝트 생성 CLI · GitHub 소스 릴리스',
       links: [
-        { label: 'npm 0.1.6', href: 'https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.6' },
-        { label: 'v0.1.6 릴리스', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.6' },
+        { label: 'npm 0.1.7', href: 'https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.7' },
+        { label: 'v0.1.7 릴리스', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.7' },
         { label: '아카이브 기록', href: '/work/archive/#archive-webview-qa-shell' },
       ],
     },
@@ -463,7 +463,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'With published 0.2.43 packages, I verified synthetic React errors and per-release source maps (Chromium, Firefox, WebKit), strict CSP (strict-dynamic and nonce), Web Worker guards, Next.js 16, Vite 8 SSR, Webpack 5 bundling, Linux/Windows CI, publint, attw and strict pnpm checks. Capture, offline-to-online same eventId delivery and pagehide sending were verified on iOS 18.6 Simulator Safari and an Android 16 System WebView emulator; physical devices and Android Chrome remain unverified. In 0.2.45, the full and lightweight SDK builds retried with the same event ID after a 503 and received 204 across eight browser and Worker combinations. In React 18.3.1 development mode, the fallback and submitted event also shared an ID.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
-      release: 'npm 0.2.46 · SDK, React and Protocol · Self-hosted collector and viewer',
+      release: 'npm 0.2.47 · SDK, React and Protocol · Self-hosted collector and viewer',
       links: [
         { label: 'Error viewer', href: 'https://hyeonse-swing.github.io/browser-error-log/' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
@@ -491,7 +491,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'With published 0.5.21 installs, I verified per-project lookup across two projects sharing an event ID, a 10,000-event JSONL performance/memory regression test, Chromium review UI E2E with axe-core WCAG 2.0 A/AA (0 violations), Linux, macOS and Windows CI (including Korean and space paths), plus publint, attw and strict pnpm checks. With the published 0.5.23 package, 4,000- and 10,000-event inputs retained their IDs, and the Chromium result for a reviewed scenario linked back to two source errors.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
-      release: 'npm 0.5.24 · Zero-dependency CLI and ESM/CJS API',
+      release: 'npm 0.5.25 · Zero-dependency CLI and ESM/CJS API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/error-to-test' },
@@ -639,14 +639,14 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       highlights: [
         'Switch between Edge and Safe to inspect insets, and use Retry after a connection error or HTTP 503 to open the same address again.',
-        'Start with npx @ihyeon/webview-qa-shell@0.1.6 init qa-shell. See the project note for installation and iOS and Android launch commands.',
+        'Start with npx @ihyeon/webview-qa-shell@0.1.7 init qa-shell. See the project note for installation and iOS and Android launch commands.',
       ],
       verification: 'The v0.1.4 release candidate retried the same test URL from 503 to 200 in an iOS 18.6 simulator and Android 16 emulator. Checks also covered cookie writes, continuing after an IndexedDB abort and default schemes for local and remote addresses. v0.1.5 introduced the npm project initializer.',
       stack: ['React Native', 'Expo', 'TypeScript', 'WebView'],
-      release: 'npm 0.1.6 project initializer · GitHub source release',
+      release: 'npm 0.1.7 project initializer · GitHub source release',
       links: [
-        { label: 'npm 0.1.6', href: 'https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.6' },
-        { label: 'v0.1.6 release', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.6' },
+        { label: 'npm 0.1.7', href: 'https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.7' },
+        { label: 'v0.1.7 release', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.7' },
         { label: 'Archive entry', href: '/en/work/archive/#archive-webview-qa-shell' },
       ],
     },

@@ -59,10 +59,10 @@ export const projectDetailsEn: Record<string, ProjectDetail> = {
       { title: 'Real WebView environments', detail: 'I built a shell that opens screens in iOS WKWebView and Android WebView to check safe areas and navigation behavior.' },
       { title: 'Inspection panel', detail: 'The console lets you inspect the viewport and storage, then copy a QA report or event log. If clipboard access is denied, it tries another way to copy and shows the result next to the button.' },
       { title: 'Retry the same address', detail: 'I fixed an Android history notification that dismissed the error screen. In an iOS simulator and an Android emulator, the same test URL returned 503 and then 200 when the Retry button was pressed after recovery.' },
-      { title: 'Start from npm', detail: 'The v0.1.6 CLI creates a new project with source and a lockfile. The generated app requires its own dependencies and platform setup for iOS and Android.' },
+      { title: 'Start from npm', detail: 'The v0.1.7 CLI creates a new project with source and a lockfile. The generated app requires its own dependencies and platform setup for iOS and Android.' },
     ],
     tags: ['React Native', 'WebView', 'QA tool'],
-    publicLink: { label: 'View the v0.1.6 release', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.6' },
+    publicLink: { label: 'View the v0.1.7 release', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.7' },
   },
   deer: {
     id: 'deer',

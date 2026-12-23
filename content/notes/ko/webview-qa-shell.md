@@ -39,7 +39,7 @@ v0.1.4 배포 후보로 iOS 18.6 시뮬레이터와 Android 16 에뮬레이터�
 v0.1.5부터 런타임 의존성이 없는 CLI로 셸의 소스와 잠금 파일을 새 폴더에 만들 수 있어요.
 
 ```sh
-npx @ihyeon/webview-qa-shell@0.1.6 init qa-shell
+npx @ihyeon/webview-qa-shell@0.1.7 init qa-shell
 cd qa-shell
 pnpm install --frozen-lockfile
 pnpm run doctor
@@ -49,6 +49,6 @@ pnpm run doctor
 
 브라우저나 Playwright에서 앱 메시지와 성공·취소·시간 초과 응답을 모의하려면 [WebView Bridge Mock](/about/#webview-bridge-mock)을 써요. 페이지의 안전 영역과 이동·로드 복구를 네이티브 엔진에서 보려면 Shell을 열어요.
 
-- [npm 0.1.6](https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.6)
-- [v0.1.6 릴리스](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.6)
-- [플랫폼 설치 안내](https://github.com/hyeonse-swing/webview-qa-shell/blob/v0.1.6/SETUP-KO.md)
+- [npm 0.1.7](https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.7)
+- [v0.1.7 릴리스](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.7)
+- [플랫폼 설치 안내](https://github.com/hyeonse-swing/webview-qa-shell/blob/v0.1.7/SETUP-KO.md)
