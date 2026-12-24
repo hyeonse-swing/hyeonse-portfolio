@@ -2,6 +2,10 @@
 
 2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했고, 2026-11-17~20과 2026-12-10 공개본 근거를 상단에 날짜별로 추가했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬·시뮬레이터·CI 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률·물리 기기 검증은 주장하지 않는다.
 
+## 2026-12-24 Browser Error Log 공개 뷰어
+
+[공개 뷰어](https://logs.hyeonse.dev/)는 로그 JSON과 릴리스별 소스맵을 현재 탭에서 읽는다. Chromium과 WebKit에서 [합성 예제](https://logs.hyeonse.dev/source-map-example.zip)의 A·B 오류를 각각 원본 파일 2행과 7행으로 복원했다. 두 파일을 읽고 결과를 확인한 뒤 1.35초까지 추가 요청이 없었다. [SDK·React·Protocol 0.2.49](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.49)의 ESM 파일을 Node.js의 gzip 기본 설정으로 압축하면 전체판이 16.0 KiB, 경량판이 7.7 KiB다.
+
 ## 2026-12-23 버전과 작업 흐름
 
 | 프로젝트 | 현재 설치본과 달라진 동작 |
@@ -90,7 +94,7 @@
 | --- | --- |
 | Hyeonse Design System | [0.5.0 아카이브](https://design-system.hyeonse.dev/releases/hyeonse-design-system-0.5.0.tgz)의 DataTable을 리턴 데스크 보류 목록에 적용. [공개 쇼케이스](https://design-system.hyeonse.dev) · [소비 앱 검증 절차](https://github.com/hyeonse-swing/hyeonse-design-system/blob/edb19ca224e860d27a334d1f18b32b6d6b2a8423/AGENTS.md) |
 | Flow QA | [0.10.2 릴리스](https://github.com/hyeonse-swing/flow-qa/releases/tag/v0.10.2)의 CLI 실행 단계 비교. 공개 npm 설치본에서 장애를 재현한 뒤 복구한 실행의 단계 변화 확인. [공개 패키지](https://www.npmjs.com/package/@ihyeon/flow-qa/v/0.10.2) |
-| Browser Error Log | SDK·React·Protocol [0.2.22 릴리스](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.22)의 공통 이벤트 참조. [0.2.21 소스맵 예제](https://hyeonse-swing.github.io/browser-error-log/source-map-example.zip) · [0.2.22 공개 설치 CI](https://github.com/hyeonse-swing/browser-error-log/actions/runs/44689712877) |
+| Browser Error Log | SDK·React·Protocol [0.2.22 릴리스](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.22)의 공통 이벤트 참조. [0.2.21 소스맵 예제](https://logs.hyeonse.dev/source-map-example.zip) · [0.2.22 공개 설치 CI](https://github.com/hyeonse-swing/browser-error-log/actions/runs/44689712877) |
 | Error to Test | [0.5.2 릴리스](https://github.com/hyeonse-swing/error-to-test/releases/tag/v0.5.2)의 검토 화면·프로젝트별 이벤트 추적과 한국어 안내. [공개 패키지](https://www.npmjs.com/package/@ihyeon/error-to-test/v/0.5.2) |
 | 리턴 데스크 | [npm 0.2.3](https://www.npmjs.com/package/@ihyeon/return-review-console/v/0.2.3)의 보류·재검수와 한 건의 이력 복사. [운영 웹](https://return-desk.hyeonse.dev/) · [공개 배포 CI](https://github.com/hyeonse-swing/return-review-console/actions/runs/44690530277) |
 | HoverShot | [0.2.3 릴리스](https://github.com/hyeonse-swing/hovershot-macos/releases/tag/v0.2.3)의 GIF 타이밍 수정. 합성 MOV 두 건과 공개 ZIP 해시·서명 확인. |
