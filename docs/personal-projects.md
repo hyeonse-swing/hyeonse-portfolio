@@ -6,12 +6,12 @@
 
 | 프로젝트 | 현재 설치본과 달라진 동작 |
 | --- | --- |
-| Browser Error Log | [SDK](https://www.npmjs.com/package/@ihyeon/browser-error-log/v/0.2.47) · [React](https://www.npmjs.com/package/@ihyeon/browser-error-log-react/v/0.2.47) · [Protocol](https://www.npmjs.com/package/@ihyeon/browser-error-log-protocol/v/0.2.47). SDK는 전송 전 삭제한 React 컴포넌트 스택을 제외하고 연속 전송 호출 사이에 추가된 이벤트도 처리한다. |
-| Error to Test | [npm 0.5.25](https://www.npmjs.com/package/@ihyeon/error-to-test/v/0.5.25). Flow QA가 사용할 최종 케이스 제목의 길이를 실행 준비 단계에서 확인한다. |
-| Demo Video | [npm 0.5.1](https://www.npmjs.com/package/@ihyeon/demo-video/v/0.5.1). 저장한 Flow QA 실행을 재생할 때 화면에 표시된 텍스트를 기준으로 확인한다. |
-| 리턴 데스크 | [npm 0.4.7](https://www.npmjs.com/package/@ihyeon/return-review-console/v/0.4.7). 이전 형식의 SQLite 데이터를 마이그레이션 전에 백업할 수 있다. |
-| QA MCP · Perf Median · A11y Gate | [QA MCP 0.3.4](https://www.npmjs.com/package/@ihyeon/qa-mcp/v/0.3.4) · [Perf Median 0.1.4](https://www.npmjs.com/package/@ihyeon/perf-median/v/0.1.4) · [A11y Gate 0.1.2](https://www.npmjs.com/package/@ihyeon/a11y-gate/v/0.1.2). 예산에 필요한 측정값이 없으면 통과를 보류하고, 접근성 비교에서는 실행하지 않은 규칙을 미검사로 구분한다. |
-| WebView QA Shell | [npm 0.1.7](https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.7) · [v0.1.7 릴리스](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.7). 앱 입력과 시작 명령에 같은 URL 검증을 적용한다. |
+| Browser Error Log | [SDK](https://www.npmjs.com/package/@ihyeon/browser-error-log/v/0.2.48) · [React](https://www.npmjs.com/package/@ihyeon/browser-error-log-react/v/0.2.48) · [Protocol](https://www.npmjs.com/package/@ihyeon/browser-error-log-protocol/v/0.2.48). SDK는 전송 전 삭제한 React 컴포넌트 스택을 제외하고 연속 전송 호출 사이에 추가된 이벤트도 처리한다. |
+| Error to Test | [npm 0.5.27](https://www.npmjs.com/package/@ihyeon/error-to-test/v/0.5.27). Flow QA가 사용할 최종 케이스 제목의 길이를 실행 준비 단계에서 확인한다. |
+| Demo Video | [npm 0.5.2](https://www.npmjs.com/package/@ihyeon/demo-video/v/0.5.2). 저장한 Flow QA 실행을 재생할 때 화면에 표시된 텍스트를 기준으로 확인한다. |
+| 리턴 데스크 | [npm 0.4.8](https://www.npmjs.com/package/@ihyeon/return-review-console/v/0.4.8). 이전 형식의 SQLite 데이터를 마이그레이션 전에 백업할 수 있다. |
+| QA MCP · Perf Median · A11y Gate | [QA MCP 0.3.5](https://www.npmjs.com/package/@ihyeon/qa-mcp/v/0.3.5) · [Perf Median 0.1.5](https://www.npmjs.com/package/@ihyeon/perf-median/v/0.1.5) · [A11y Gate 0.1.3](https://www.npmjs.com/package/@ihyeon/a11y-gate/v/0.1.3). 예산에 필요한 측정값이 없으면 통과를 보류하고, 접근성 비교에서는 실행하지 않은 규칙을 미검사로 구분한다. |
+| WebView QA Shell | [npm 0.1.9](https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.9) · [v0.1.9 릴리스](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.9). 앱 입력과 시작 명령에 같은 URL 검증을 적용한다. |
 | QA Suite · 포트폴리오 | [QA Hub](https://qa.hyeonse.dev/?lang=ko#builder)에서 선택한 패키지가 모두 지원하는 Node 버전과 실행 순서를 안내한다. 검증기와 웹뷰 섹션 공유 링크를 바로 열 수 있고, 좁은 화면과 키보드로 코드 예시를 읽을 수 있다. |
 
 ## 2026-12-21 후속 배포와 확인
