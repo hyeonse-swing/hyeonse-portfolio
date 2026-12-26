@@ -28,7 +28,7 @@
 .expand summary:hover .expandLabel { text-decoration: underline; text-underline-offset: 4px; }
 .expand summary:focus-visible, .links a:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 3px; border-radius: 2px; }
 @media (prefers-reduced-motion: reduce) { .expandIcon { transition: none; } }
-.detailBody { max-width: 940px; padding: 12px 0 8px; }
+.detailBody { max-width: 940px; overflow-wrap: anywhere; padding: 12px 0 8px; }
 .problem { margin-bottom: 22px; }
 .problem :is(h4, h5), .verification :is(h4, h5) { font-size: 14px; font-weight: 650; line-height: 1.6; }
 .problem p { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.85; }
@@ -47,7 +47,7 @@
 @media (max-width: 1050px) { .detailIntro { grid-template-columns: minmax(170px, .7fr) minmax(0, 1.3fr); }.detailIntro .links { grid-column: 2; justify-content: flex-start; } }
 @media (max-width: 900px) { .overview { grid-template-columns: 1fr; }.card { padding: calc(24px * var(--space-factor)); }.card .release { margin-top: 0; } }
 @media (max-width: 700px) { .detailIntro { grid-template-columns: 1fr; gap: 10px; }.detailIntro .links { grid-column: auto; margin-top: 2px; }.detail { padding: 23px 0; }.detailBody { padding-top: 8px; }.decisions { gap: 18px; } }
-@media (max-width: 480px) { .decisions { grid-template-columns: 1fr; }.verification { padding: 16px; } }
+@media (max-width: 480px) { .decisions { grid-template-columns: minmax(0, 1fr); }.verification { padding: 16px; } }
 
 .index, .release, .release span { font-size: var(--portfolio-meta-font); }
 .summary, .detailIntro p, .problem p, .decisions p,

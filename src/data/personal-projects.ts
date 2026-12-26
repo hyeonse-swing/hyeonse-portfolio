@@ -58,9 +58,9 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '선택 케이스 실행, 원본 실행에 연결되는 CLI 실패 재실행(rerun·--dry-run), 웹과 모바일 단계를 한 보고서로 묶는 교차 환경 여정(journey)을 지원해요. 웹 케이스는 외부 에이전트 전달 묶음으로도 내보낼 수 있어요.',
         'flow-qa compare는 단계 정보가 있는 두 보고서에서 마지막으로 함께 성공한 단계와 처음 결과가 갈린 단계를 짚어줘요. 이전 형식의 보고서도 케이스 단위로 비교할 수 있어요.',
       ],
-      verification: 'npm에서 0.15.5를 설치해 합성 반품 승인의 2회 실행 단계 비교(compare)와 실패 케이스만 원본에 연결해 재실행하는 rerun을 확인했어요. Linux·macOS·Windows CI 모두에서 테스트·단계별 비교(smoke:steps)·패키지 소비·publint·attw·pnpm 엄격 설치를 통과했어요. 0.16.1 공개 설치본에서는 512바이트를 넘는 한글 테스트 제목을 사전에 거절하고, 실패한 C1만 다시 실행해 원본 실행과 비교했어요.',
+      verification: '0.16.5에서는 Windows에서 두 명령이 동시에 설정을 저장할 때 파일이 잠시 잠기면 다시 시도해요. 잠금이 풀리지 않으면 원본을 유지해요. Windows의 Node 26에서 동시 저장을 포함한 테스트 193개를 통과했고, TypeScript 7.1.2로 ESM과 CommonJS 양쪽의 타입을 확인했어요.',
       stack: ['TypeScript', 'Node.js', 'e2e', 'Zod'],
-      release: 'npm 공개 · CLI·로컬 웹 UI·프로그래밍 API',
+      release: 'npm 0.16.5 · CLI·로컬 웹 UI·프로그래밍 API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/flow-qa' },
@@ -85,7 +85,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '공개 뷰어는 오류 JSON과 소스맵을 현재 브라우저 탭에서 읽어요. 릴리스별 소스맵으로 같은 app.js 위치에서 난 오류도 빌드에 맞는 원본 파일과 줄로 따라갈 수 있어요. SDK는 Retry-After 대기 반영과 flushWithResult를 지원해요.',
         '자체 호스팅 Node.js 수집기와 뷰어에서 SQLite/JSONL 보관, 프로젝트·종류·기간 필터, 스택 확인을 제공해요. SQLite 로그는 원본을 바꾸지 않고 크기 제한을 둔 내보내기로 옮길 수 있어요.',
       ],
-      verification: '0.2.43 공개 패키지로 합성 React 오류·릴리스별 소스맵(Chromium·Firefox·WebKit), 엄격 CSP(strict-dynamic·nonce), Web Worker 전역 가드, Next.js 16·Vite 8 SSR·Webpack 5 번들링, Linux·Windows CI·publint·attw·pnpm 엄격 설치를 통과했어요. iOS 18.6 시뮬레이터 Safari와 Android 16 System WebView 에뮬레이터에서 수집·오프라인 복구 동일 eventId·pagehide 전송을 검증했으며, 실제 물리 기기와 Android Chrome은 미검증 범위로 남겼어요. 0.2.45에서는 SDK 전체판과 경량판의 브라우저·Worker 8개 조합에서 503 후 같은 이벤트 ID로 다시 보내 204를 받았어요. React 18.3.1 개발 모드에서 대체 화면과 전송 이벤트 ID도 일치했어요.',
+      verification: '0.2.52의 전체판과 경량판을 Chromium·Firefox·WebKit에서 각각 실행했어요. React 18용 테스트가 19로 실행되는 실수를 잡기 위해 브라우저에서 React와 React DOM의 버전을 함께 확인해요. 18.3.1과 19.3.1 모두 합성 오류가 났을 때 대체 화면이 열렸고 필터로 지운 스택은 전송되지 않았어요.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
       release: 'npm 0.2.52 · SDK·React·Protocol · 자체 수집기·뷰어',
       links: [
@@ -93,6 +93,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
         { label: 'SDK · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log' },
         { label: 'React · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log-react' },
+        { label: 'Protocol · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log-protocol' },
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: '오류 ID → 테스트 → 복구 예제', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md#한국어' },
       ],
@@ -113,7 +114,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '관측된 오류 묶음을 미선택·차단·검토 준비로 나눠 후보에서 빠진 범위를 확인해요. 검토 준비는 테스트 통과나 서비스 전체 커버리지를 뜻하지 않아요.',
         '검토한 케이스의 Flow QA 결과를 원본 오류에 연결해요. 대상별 결과 이력을 분리해 다른 대상이나 이전 통과가 현재 실패·미실행을 가리지 않도록 해요.',
       ],
-      verification: '0.5.21 공개 설치본에서 같은 이벤트 ID의 프로젝트별 분리 조회, 10,000건 JSONL 성능·메모리 회귀 테스트, Chromium 검토 UI E2E 및 axe-core WCAG 2.0 A/AA(위반 0건), Linux·macOS·Windows(한글·공백 경로 포함) CI, publint·attw·pnpm 엄격 설치를 통과했어요. 0.5.23 공개 설치본에서는 4천·1만 건 입력의 ID 보존을 확인했고, 검토를 마친 시나리오의 Chromium 결과를 원본 오류 두 건에 연결했어요.',
+      verification: '0.5.28로 합성 오류를 테스트로 바꾸고 실행 결과를 원본 오류에 연결했어요. 한글 제목을 정규화한 뒤 ID까지 합쳐 512바이트인 경우는 검증을 통과했고, 513바이트인 경우는 작업 폴더를 만들기 전에 중단했어요.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
       release: 'npm 0.5.28 · 무의존성 CLI·ESM/CJS API',
       links: [
@@ -139,7 +140,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '단일 웹 실행뿐 아니라 여러 환경을 오간 Flow QA 여정(journey) 보고서의 클립을 실행 순서대로 합치고 검증 결과·실패 단계를 자막으로 남겨요.',
         '사전 컴파일된 ESM·CommonJS 프로그래밍 API와 .d.ts 타입 선언, 환경 진단(doctor), Codex 스킬 설치(install-skills)를 함께 제공해요.',
       ],
-      verification: '0.5.0 공개 설치본을 Ubuntu·Windows·macOS CI(Node 22.13~26)에서 검증했어요. 빈 폴더 설치 후 ESM/CJS 로딩, publint·attw·pnpm 엄격 설치, FFmpeg 없는 --format webm 한국어 자막 출력과 FFprobe H.264 MP4 출력을 확인했고, 모바일 시뮬레이터 직접 녹화는 범위 밖이며 저장된 클립 합성만 지원해요.',
+      verification: '0.5.3에서 Flow QA 0.16.5의 합성 실행 기록을 1280×720 H.264 영상으로 만들었어요. 숨겨진 문구까지 포함해야 통과하는 검사는 원래 실행과 재생에서 모두 실패했고, 화면에 보이는 문구만 검사하면 둘 다 통과했어요. 모바일은 저장된 클립만 합성해요.',
       stack: ['TypeScript', 'Node.js', 'Playwright', 'FFmpeg'],
       release: 'npm 0.5.3 · CLI·Node.js API·Codex 스킬',
       links: [
@@ -164,7 +165,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '웹 데모는 합성 데이터로 동작하며 방문자의 브라우저에 기록을 보관해요. 로컬 콘솔은 OS 로캘 기반 한·영 기본 언어, SQLite 승인·재시도 보관과 백업·복구, ESM/CJS 프로그래밍 API를 제공해요.',
         '로컬 QA 예제와 QA Suite 주간 카나리 CI는 Browser Error Log → Error to Test → Flow QA → Demo Video까지 같은 오류와 복구 흐름을 공개 npm 최신본으로 함께 검증해요.',
       ],
-      verification: '공개 웹 데모와 npm 0.4.6 설치본에서 한·영 이력 복사, 새로고침 뒤 보류 필터·정렬 복원, 0.1.x~0.3.x SQLite 마이그레이션 회귀, 동시 최종 결정 중 단건 반영, 16개 화면 axe-core WCAG 2.0 A/AA(위반 0건)를 확인했어요. Linux·macOS·Windows(Node 22.13) 공개 패키지 소비와 publint·attw·pnpm 엄격 설치도 통과했어요.',
+      verification: '0.4.9로 이전 버전인 0.1.4의 승인 기록을 옮겨 봤어요. 원본 데이터베이스를 그대로 두고 백업에서 복원해 기존 영수증을 다시 조회했어요. 기본 키가 잘못된 데이터베이스는 백업과 복원을 거부했어요.',
       stack: ['TypeScript', 'React', 'Hyeonse Design System', 'SQLite', 'Playwright'],
       release: 'npm 0.4.9 · 웹 데모·CLI·API',
       links: [
@@ -191,7 +192,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'qa-mcp doctor로 워크스페이스와 7개 선택 피어를 점검하고, qa-mcp init-config로 Claude Desktop·Claude Code·Cursor·Codex·VS Code·Antigravity용 설정을 바로 생성해요.',
         '자식 프로세스 실행 전 시크릿·토큰 환경변수를 제거하고 10 MiB 초과 페이로드를 차단하며 ESM·CommonJS·.d.ts 듀얼 빌드를 함께 제공해요.',
       ],
-      verification: '공개 npm 0.3.0(OIDC Sigstore provenance 적용) 및 strict 격리 pnpm@10에서 ESM·CJS, CLI, 9개 도구 stdio MCP 핸드셰이크를 확인했어요. 51회 동시·연속 stdio 소크와 실 @ihyeon/error-to-test·@ihyeon/perf-median·@ihyeon/a11y-gate 비모킹 연동, Ubuntu(Node 22/24/26)·macOS·Windows CI(8/8), publint --strict·attw를 통과했어요. 0.3.2에서는 미검사 3건이 해결로 집계되지 않았고, 404와 잘못 쓴 성능 예산 키를 거절했어요.',
+      verification: '공식 MCP 레지스트리와 npm에서 0.3.7을 확인했어요. 같은 페이지를 더 좁은 범위로 다시 검사했을 때 빠진 항목을 미검사로 남겼고, 접근성 점수가 없으면 성능 예산 검사를 통과시키지 않았어요.',
       stack: ['TypeScript', 'Node.js', 'MCP', 'Zod'],
       release: 'npm 0.3.7 · 로컬 stdio MCP 서버·CLI·API',
       links: [
@@ -216,7 +217,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'perf-median compare는 절대 임계치와 베이스라인 대비 회귀 델타 예산을 함께 판정해 초과 시 종료 코드 1과 PR용 Markdown·다크/라이트 단일 HTML 리포트를 출력해요.',
         'ESM·CommonJS·.d.ts 듀얼 빌드를 `.`과 `./core` 두 진입점으로 제공해요.',
       ],
-      verification: '공개 npm 0.1.2(OIDC Sigstore provenance 적용) 및 strict 격리 pnpm@10에서 ESM/CJS(`.`: 23 / `./core`: 16) 및 CLI를 확인했어요. Playwright Chromium 캐시 자동 탐색, 다크/라이트 HTML 리포트 실 Chrome Lighthouse 접근성 100/100, Ubuntu(Node 22.22/24/26)·macOS·Windows 실 Lighthouse E2E(8/8)와 publint --strict·attw(8/8 🟢)를 통과했어요. 0.1.3에서는 예산 키의 오타를 거절하고 수정할 키를 안내했어요. 올바른 예산의 통과와 제한 초과도 확인했어요.',
+      verification: '0.1.7로 합성 페이지의 전송량을 늘려 예산 초과를 재현하고 원래 크기로 되돌린 뒤 다시 통과하는지 확인했어요. 접근성 하한이 90점일 때 89점과 미측정 결과는 모두 실패했어요.',
       stack: ['TypeScript', 'Node.js', 'Lighthouse', 'CLI'],
       release: 'npm 0.1.7 · CLI·ESM/CJS API·HTML/MD 리포트',
       links: [
@@ -241,9 +242,9 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         '결제 성공/취소·본인인증 타임아웃·권한 거부·딥링크 복귀 프리셋과 5종 Safe Area 프리셋, 타임라인 JSON(timeline-1) 내보내기를 제공해요.',
         '플로팅 인스펙터는 실시간 타임라인·프리셋 전환·JSON 복사를 제공하며 axe-core WCAG 2.0 A/AA 위반 0건을 검증했어요.',
       ],
-      verification: '공개 npm 0.1.2(OIDC Sigstore provenance 적용, 0 deps) 및 strict 격리 pnpm@10에서 3개 서브패스 ESM/CJS 로드를 확인했어요. Ubuntu(Node 22/24/26)·macOS·Windows CI에서 실 Apple WebKit·Chromium·Firefox 3엔진 E2E, RN WebView document/window 패리티, O(1) 링버퍼(1,500건), 3엔진 라이트/다크 axe-core(위반 0건), publint --strict·attw(12/12 🟢)를 통과했어요. 0.1.3에서는 초기화나 시나리오 전환이 실패해도 기존 상태가 유지됐어요. Playwright 타입 검사와 Chromium·Firefox·WebKit의 성공·취소·시간 초과 시나리오를 확인했어요.',
+      verification: '0.1.6으로 iOS 결제 성공과 Android·React Native 결제 취소를 모의 실행했어요. TypeScript 7.1.2에서 기본 API, Playwright 헬퍼, 인스펙터의 타입을 확인하고 세 진입점을 import와 require로 각각 불러왔어요.',
       stack: ['TypeScript', 'Playwright', 'WebView', 'CSS tokens'],
-      release: 'npm 공개 (OIDC provenance) · 0-deps SDK·Playwright 헬퍼·인스펙터',
+      release: 'npm 0.1.6 · 무의존성 SDK·Playwright 헬퍼·인스펙터',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/webview-bridge-mock' },
@@ -265,7 +266,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'Edge와 Safe 모드를 바꾸며 화면 여백을 확인하고, 연결 오류나 HTTP 503 뒤에는 Retry로 같은 주소를 다시 열 수 있어요.',
         'npx @ihyeon/webview-qa-shell@0.1.9 init qa-shell로 시작해요. 설치와 iOS·Android 실행 명령은 프로젝트 기록에 정리했어요.',
       ],
-      verification: 'v0.1.4 배포 후보는 iOS 18.6 시뮬레이터와 Android 16 에뮬레이터에서 같은 시험 URL을 Retry해 503에서 200으로 복구했어요. 쿠키 저장 판정, IndexedDB 중단 후 다음 검사 진행, CLI와 앱의 URL 처리 일치도 확인했어요. v0.1.5에서 npm 프로젝트 생성 CLI를 제공했어요.',
+      verification: '0.1.9로 프로젝트를 생성해 주소 7개를 앱과 CLI에서 같은 기준으로 처리하는지 확인했어요. iOS 18.6 시뮬레이터와 Android API 36 에뮬레이터에서는 시험 페이지가 열렸어요. 실기기 검증은 아직 남아 있어요.',
       stack: ['React Native', 'Expo', 'TypeScript', 'WebView'],
       release: 'npm 0.1.9 프로젝트 생성 CLI · GitHub 소스 릴리스',
       links: [
@@ -313,7 +314,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'a11y-gate compare는 신규·유지·해결·면제·만료 건을 계산해 PR Markdown과 라이트/다크 단독 HTML 리포트를 출력해요.',
         '런타임 의존성을 playwright·axe-core 두 개로 최소화했고 ESM·CommonJS·.d.ts 듀얼 빌드를 `.`과 `./core`로 제공해요.',
       ],
-      verification: '공개 npm 0.1.0(첫 버전부터 OIDC Sigstore provenance 적용) 타볼 SHA-512 무결성 및 strict 격리 pnpm@10 소비를 확인했어요. Ubuntu(Node 22/24/26)·macOS·Windows CI(8/8)에서 17개 테스트(다크모드 명도 대비·버튼 이름 회귀→베이스라인→신규 실패→만료 waiver 실패·자체 HTML 리포트 8타겟 도그푸딩 0건), publint --strict·attw(8/8 🟢)를 통과했어요. 0.1.1에서는 404를 검사 실패로 처리하고, 검사 범위를 줄였을 때 미검사 3건을 해결에서 제외했어요. 실제 수정 후에는 4건이 해결로 집계됐어요.',
+      verification: '0.1.5로 같은 페이지를 WCAG A·AA, A, A·AA 순서로 검사했어요. A만 검사했을 때 빠진 AA 위반은 미검사로 남고, 다시 AA를 포함하면 기존 위반으로 표시됐어요. 이 과정에서 해결 건수는 늘지 않았어요.',
       stack: ['TypeScript', 'Playwright', 'axe-core', 'CLI'],
       release: 'npm 0.1.5 · CLI·ESM/CJS API·HTML/MD 리포트',
       links: [
@@ -434,9 +435,9 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'Supports selected-case runs, CLI reruns linked to the original run (rerun and --dry-run), and cross-environment journeys that combine web and mobile steps in one report. Web cases can also be exported as a separate agent handoff bundle.',
         'With step evidence in both reports, flow-qa compare shows the last step that passed in both runs and the first step where their results differed. Older reports still support case-level comparisons.',
       ],
-      verification: 'I installed 0.15.5 from npm and verified two-run step comparison (compare) and linked CLI reruns of failing cases on a synthetic return approval flow. Linux, macOS and Windows CI all passed tests, per-step comparison (smoke:steps), packed installs, publint, attw and strict pnpm isolation. With the published 0.16.1 package, a Korean test title over 512 bytes was rejected before execution. I reran the failing C1 case alone and compared it with the original run.',
+      verification: 'In 0.16.5, Flow QA retries a save when two commands briefly lock the same settings file on Windows. If the lock persists, the original file stays intact. All 193 tests passed on Windows with Node 26, including concurrent saves. I checked both ESM and CommonJS types with TypeScript 7.1.2.',
       stack: ['TypeScript', 'Node.js', 'e2e', 'Zod'],
-      release: 'Published on npm · CLI, local web UI and programmatic API',
+      release: 'npm 0.16.5 · CLI, local web UI and programmatic API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/flow-qa' },
@@ -461,7 +462,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'The public viewer reads error JSON and source maps in the current browser tab. A source map for each release traces errors at the same app.js position to build-specific original files and lines. The SDK supports Retry-After backoff and flushWithResult.',
         'A self-hosted Node.js collector and viewer provide SQLite/JSONL storage, project/type/date filters and stack inspection. SQLite logs can be exported with a size limit without changing the source database.',
       ],
-      verification: 'With published 0.2.43 packages, I verified synthetic React errors and per-release source maps (Chromium, Firefox, WebKit), strict CSP (strict-dynamic and nonce), Web Worker guards, Next.js 16, Vite 8 SSR, Webpack 5 bundling, Linux/Windows CI, publint, attw and strict pnpm checks. Capture, offline-to-online same eventId delivery and pagehide sending were verified on iOS 18.6 Simulator Safari and an Android 16 System WebView emulator; physical devices and Android Chrome remain unverified. In 0.2.45, the full and lightweight SDK builds retried with the same event ID after a 503 and received 204 across eight browser and Worker combinations. In React 18.3.1 development mode, the fallback and submitted event also shared an ID.',
+      verification: 'I ran the full and lite builds of 0.2.52 in Chromium, Firefox and WebKit. Each test checks both React and React DOM in the browser so that a React 19 install cannot silently replace the React 18 test. With 18.3.1 and 19.3.1, a synthetic error opened the fallback UI and the payload omitted both filtered stacks.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
       release: 'npm 0.2.52 · SDK, React and Protocol · Self-hosted collector and viewer',
       links: [
@@ -469,6 +470,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
         { label: 'SDK · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log' },
         { label: 'React · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log-react' },
+        { label: 'Protocol · npm', href: 'https://www.npmjs.com/package/@ihyeon/browser-error-log-protocol' },
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'Error ID → test → recovery example', href: 'https://github.com/hyeonse-swing/return-review-console/blob/main/qa/README.md#english' },
       ],
@@ -489,7 +491,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'Lists every observed error group as unselected, blocked, or review-ready, so excluded groups remain visible. Review-ready does not mean a test passed or that production coverage is complete.',
         'Links reviewed Flow QA results back to source error groups, separating targets by identity so another target or an earlier pass cannot mask a current failure or unrun case.',
       ],
-      verification: 'With published 0.5.21 installs, I verified per-project lookup across two projects sharing an event ID, a 10,000-event JSONL performance/memory regression test, Chromium review UI E2E with axe-core WCAG 2.0 A/AA (0 violations), Linux, macOS and Windows CI (including Korean and space paths), plus publint, attw and strict pnpm checks. With the published 0.5.23 package, 4,000- and 10,000-event inputs retained their IDs, and the Chromium result for a reviewed scenario linked back to two source errors.',
+      verification: 'With 0.5.28, I turned a synthetic error into a test and linked the run back to the error. A normalized Korean title and its ID passed at 512 bytes. At 513 bytes, preparation stopped before creating a workspace.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
       release: 'npm 0.5.28 · Zero-dependency CLI and ESM/CJS API',
       links: [
@@ -515,7 +517,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'Replays both single-web Flow QA runs and multi-environment journey reports, stitching embedded clips in execution order with pass/fail step captions.',
         'Ships typed ESM and CommonJS programmatic APIs, environment diagnostics (doctor) and Codex skill installation (install-skills).',
       ],
-      verification: 'Verified published 0.5.0 installs in Ubuntu, Windows and macOS CI (Node 22.13–26), covering fresh installs, ESM/CJS loading, publint, attw, strict pnpm isolation, FFmpeg-free --format webm Korean caption output and FFprobe H.264 MP4 output. Direct mobile simulator recording is out of scope; it stitches saved journey clips.',
+      verification: 'I used 0.5.3 to render a synthetic Flow QA 0.16.5 run as a 1280 × 720 H.264 video. A check that required hidden text failed in both the original run and the replay. Matching only visible text passed in both. Mobile workflows use prerecorded clips.',
       stack: ['TypeScript', 'Node.js', 'Playwright', 'FFmpeg'],
       release: 'npm 0.5.3 · CLI, Node.js API and Codex skills',
       links: [
@@ -540,7 +542,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'The web demo runs on synthetic data and keeps history in the visitor’s browser. The local console adds locale-based EN/KO defaults, SQLite approval and replay storage with backup/restore, and typed ESM/CJS programmatic APIs.',
         'The local QA example and the QA Suite weekly canary CI verify the end-to-end flow across published npm latest packages: Browser Error Log → Error to Test → Flow QA → Demo Video.',
       ],
-      verification: 'Verified Korean and English history copy, hold-queue filter restoration after reload, legacy 0.1.x–0.3.x SQLite migration regressions, single-winner concurrent approvals and axe-core WCAG 2.0 A/AA (0 violations across 16 views) across the public demo and npm 0.4.6, plus Linux, macOS and Windows (Node 22.13) publint, attw and strict pnpm checks.',
+      verification: 'I tested 0.4.9 with approvals saved by 0.1.4. The original database stayed intact, and I could retrieve the previous receipt after restoring the backup. Backup and restore both rejected databases with invalid primary keys.',
       stack: ['TypeScript', 'React', 'Hyeonse Design System', 'SQLite', 'Playwright'],
       release: 'npm 0.4.9 · Web demo, CLI and API',
       links: [
@@ -567,7 +569,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'Ships qa-mcp doctor to inspect workspace and all seven optional peers, plus qa-mcp init-config to generate snippets for Claude Desktop, Claude Code, Cursor, Codex, VS Code and Antigravity.',
         'Strips secret/token environment variables before spawning child processes, rejects payloads over 10 MiB and provides dual ESM/CJS builds with .d.ts declarations.',
       ],
-      verification: 'Verified published npm 0.3.0 (with OIDC Sigstore provenance) and strict isolated pnpm@10 installs across ESM/CJS, CLI and live 9-tool stdio MCP handshakes. Passed a 51-call concurrent stdio soak, non-mocked interop with real @ihyeon/error-to-test, @ihyeon/perf-median and @ihyeon/a11y-gate, Ubuntu (Node 22/24/26), macOS and Windows CI (8/8), publint --strict and attw. In 0.3.2, three untested combinations stayed untested, and HTTP 404 and misspelled performance budget keys were rejected.',
+      verification: 'I verified 0.3.7 in both the official MCP Registry and npm. When a follow-up scan covered fewer rules, the server kept omitted issues marked as unscanned. A missing accessibility score also failed the performance budget.',
       stack: ['TypeScript', 'Node.js', 'MCP', 'Zod'],
       release: 'npm 0.3.7 · Local stdio MCP server, CLI and API',
       links: [
@@ -592,7 +594,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'perf-median compare enforces both absolute and baseline-delta budgets, exiting 1 on violations and outputting PR Markdown or a standalone dark/light HTML diff report.',
         'Ships dual ESM/CJS builds with full .d.ts declarations across both . and ./core entrypoints.',
       ],
-      verification: 'Verified published npm 0.1.2 (with OIDC Sigstore provenance) and strict isolated pnpm@10 installs (ESM/CJS 23 root / 16 core exports and CLI). Passed Playwright Chromium cache auto-discovery, Lighthouse 100/100 accessibility on light/dark HTML reports, Ubuntu (Node 22.22/24/26), macOS and Windows live Lighthouse E2E (8/8), publint --strict and attw (8/8 🟢). In 0.1.3, a misspelled budget key was rejected with a suggested correction. Valid budgets passed or failed according to their limits.',
+      verification: 'I increased the transfer size of a synthetic page to exceed the budget in 0.1.7, then restored the original size and confirmed it passed again. With a minimum accessibility score of 90, both 89 and a missing score failed.',
       stack: ['TypeScript', 'Node.js', 'Lighthouse', 'CLI'],
       release: 'npm 0.1.7 · CLI, ESM/CJS API and HTML/MD reports',
       links: [
@@ -617,9 +619,9 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'Includes presets for payment success/cancel, auth timeout, location denial and deeplink return, plus five Safe Area presets and timeline-1 JSON export.',
         'Floating Dev Inspector renders live bridge traffic with one-click preset switching and verified 0 axe-core WCAG 2.0 A/AA violations.',
       ],
-      verification: 'Verified published npm 0.1.2 (with OIDC Sigstore provenance, 0 deps) and strict isolated pnpm@10 across all three ESM/CJS subpaths. Ubuntu (Node 22/24/26), macOS and Windows CI passed real Apple WebKit, Chromium and Firefox 3-engine E2E, RN WebView document/window parity, O(1) ring buffer (1,500 calls), 3-engine light/dark axe-core WCAG 2.0 A/AA (0 violations), publint --strict and attw (12/12 🟢). In 0.1.3, failed setup and scenario changes preserved the prior state. Playwright type checks and success, cancellation and timeout scenarios passed in Chromium, Firefox and WebKit.',
+      verification: 'I used 0.1.6 to simulate a successful payment on iOS and cancellations on Android and React Native. I checked the types of the main API, Playwright helper and inspector with TypeScript 7.1.2, then loaded each with both import and require.',
       stack: ['TypeScript', 'Playwright', 'WebView', 'CSS tokens'],
-      release: 'Published on npm (OIDC provenance) · Zero-dep SDK, Playwright helper and inspector',
+      release: 'npm 0.1.6 · Zero-dependency SDK, Playwright helper and inspector',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/webview-bridge-mock' },
@@ -641,7 +643,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'Switch between Edge and Safe to inspect insets, and use Retry after a connection error or HTTP 503 to open the same address again.',
         'Start with npx @ihyeon/webview-qa-shell@0.1.9 init qa-shell. See the project note for installation and iOS and Android launch commands.',
       ],
-      verification: 'The v0.1.4 release candidate retried the same test URL from 503 to 200 in an iOS 18.6 simulator and Android 16 emulator. Checks also covered cookie writes, continuing after an IndexedDB abort and default schemes for local and remote addresses. v0.1.5 introduced the npm project initializer.',
+      verification: 'I generated a project with 0.1.9 and checked that the app and CLI handled seven URL inputs consistently. The test page opened in the iOS 18.6 simulator and Android API 36 emulator. Physical device testing is still pending.',
       stack: ['React Native', 'Expo', 'TypeScript', 'WebView'],
       release: 'npm 0.1.9 project initializer · GitHub source release',
       links: [
@@ -689,7 +691,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         'a11y-gate compare reports new, persisted, resolved, waived and expired counts in PR Markdown and standalone light/dark HTML reports.',
         'Keeps runtime dependencies to playwright and axe-core only, shipping dual ESM/CJS builds with .d.ts/.d.cts declarations across . and ./core.',
       ],
-      verification: 'Verified published npm 0.1.0 (with OIDC Sigstore provenance from the first release), tarball SHA-512 integrity and strict isolated pnpm@10 installs. Passed Ubuntu (Node 22/24/26), macOS and Windows CI (8/8) with 17 tests (dark-mode contrast & button-name regression → baseline → new regression fail → expired waiver fail → 8-target dogfood self-audit with 0 violations), publint --strict and attw (8/8 🟢). In 0.1.1, HTTP 404 failed the scan. Narrowing the scope left three combinations untested, and fixing the original violations counted four as resolved.',
+      verification: 'I scanned the same page with 0.1.5 using WCAG A and AA, then A alone, then both levels again. The omitted AA issue was marked unscanned and returned as an existing issue when I restored AA. The resolved count stayed at zero.',
       stack: ['TypeScript', 'Playwright', 'axe-core', 'CLI'],
       release: 'npm 0.1.5 · CLI, ESM/CJS API and HTML/MD reports',
       links: [

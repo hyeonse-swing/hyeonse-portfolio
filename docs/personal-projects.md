@@ -2,6 +2,15 @@
 
 2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했고, 2026-11-17~20과 2026-12-10 공개본 근거를 상단에 날짜별로 추가했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬·시뮬레이터·CI 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률·물리 기기 검증은 주장하지 않는다.
 
+## 2026-12-27 공개 QA 패키지 12종
+
+[QA Suite 버전표](https://qa.hyeonse.dev/?lang=ko#matrix)와 npm 공개 설치본의 버전, Node 지원 범위, 무결성을 대조했다. [Ubuntu·Windows 연동 검사](https://github.com/hyeonse-swing/ihyeon-qa-hub/actions/runs/51975919871)에서 npm과 pnpm으로 설치해 실행했다. [Node 호환성 검사](https://github.com/hyeonse-swing/ihyeon-qa-hub/actions/runs/51975923159)는 Ubuntu·Windows·macOS에서 각 패키지가 지원하는 버전만 검사했다.
+
+- [Browser Error Log 0.2.52](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.52)는 SDK, React, Protocol을 같은 버전으로 설치했다. Chromium·Firefox·WebKit에서 전체판과 경량판의 합성 오류를 검사했다. 브라우저에서 읽은 React와 React DOM은 두 환경에서 각각 18.3.1과 19.3.1이었다.
+- [Flow QA 0.16.5](https://github.com/hyeonse-swing/flow-qa/releases/tag/v0.16.5)의 [Windows·Node 26 검사](https://github.com/hyeonse-swing/flow-qa/actions/runs/51974946301/job/160698074616)에서 설정 동시 저장, 잠금 재시도와 원본 보존을 포함한 193개 테스트를 통과했다. [Error to Test 0.5.28](https://github.com/hyeonse-swing/error-to-test/releases/tag/v0.5.28)과 연결해 제목 길이 경계를 확인했고 [Demo Video 0.5.3](https://github.com/hyeonse-swing/demo-video/releases/tag/v0.5.3)으로 1280×720 H.264 영상을 만들었다. [리턴 데스크 0.4.9](https://github.com/hyeonse-swing/return-review-console/releases/tag/v0.4.9)는 0.1.4의 승인 기록을 복원해 대조했다.
+- Flow QA와 Error to Test, [QA MCP 0.3.7](https://github.com/hyeonse-swing/qa-mcp/releases/tag/v0.3.7), [A11y Gate 0.1.5](https://github.com/hyeonse-swing/a11y-gate/releases/tag/v0.1.5), [Perf Median 0.1.7](https://github.com/hyeonse-swing/perf-median/releases/tag/v0.1.7), [WebView Bridge Mock 0.1.6](https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.6)의 진입점 10개를 ESM과 CommonJS에서 실행하고 TypeScript 7.1.2로 타입을 확인했다.
+- [WebView QA Shell 0.1.9](https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.9)는 새로 생성한 프로젝트에서 주소 7개를 다시 검사했다. iOS 18.6 시뮬레이터와 Android API 36 에뮬레이터의 페이지 열기는 같은 버전의 12월 24일 검증 기록에 근거한다. 실기기 검증은 남아 있다.
+
 ## 2026-12-24 Browser Error Log 공개 뷰어
 
 [공개 뷰어](https://logs.hyeonse.dev/)는 로그 JSON과 릴리스별 소스맵을 현재 탭에서 읽는다. Chromium과 WebKit에서 [합성 예제](https://logs.hyeonse.dev/source-map-example.zip)의 A·B 오류를 각각 원본 파일 2행과 7행으로 복원했다. 두 파일을 읽고 결과를 확인한 뒤 1.35초까지 추가 요청이 없었다. [SDK·React·Protocol 0.2.49](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.49)의 ESM 파일을 Node.js의 gzip 기본 설정으로 압축하면 전체판이 16.0 KiB, 경량판이 7.7 KiB다.
