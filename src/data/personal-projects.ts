@@ -87,7 +87,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.2.43 공개 패키지로 합성 React 오류·릴리스별 소스맵(Chromium·Firefox·WebKit), 엄격 CSP(strict-dynamic·nonce), Web Worker 전역 가드, Next.js 16·Vite 8 SSR·Webpack 5 번들링, Linux·Windows CI·publint·attw·pnpm 엄격 설치를 통과했어요. iOS 18.6 시뮬레이터 Safari와 Android 16 System WebView 에뮬레이터에서 수집·오프라인 복구 동일 eventId·pagehide 전송을 검증했으며, 실제 물리 기기와 Android Chrome은 미검증 범위로 남겼어요. 0.2.45에서는 SDK 전체판과 경량판의 브라우저·Worker 8개 조합에서 503 후 같은 이벤트 ID로 다시 보내 204를 받았어요. React 18.3.1 개발 모드에서 대체 화면과 전송 이벤트 ID도 일치했어요.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
-      release: 'npm 0.2.51 · SDK·React·Protocol · 자체 수집기·뷰어',
+      release: 'npm 0.2.52 · SDK·React·Protocol · 자체 수집기·뷰어',
       links: [
         { label: '오류 뷰어', href: 'https://logs.hyeonse.dev/' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
@@ -115,7 +115,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.5.21 공개 설치본에서 같은 이벤트 ID의 프로젝트별 분리 조회, 10,000건 JSONL 성능·메모리 회귀 테스트, Chromium 검토 UI E2E 및 axe-core WCAG 2.0 A/AA(위반 0건), Linux·macOS·Windows(한글·공백 경로 포함) CI, publint·attw·pnpm 엄격 설치를 통과했어요. 0.5.23 공개 설치본에서는 4천·1만 건 입력의 ID 보존을 확인했고, 검토를 마친 시나리오의 Chromium 결과를 원본 오류 두 건에 연결했어요.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
-      release: 'npm 0.5.27 · 무의존성 CLI·ESM/CJS API',
+      release: 'npm 0.5.28 · 무의존성 CLI·ESM/CJS API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/error-to-test' },
@@ -193,7 +193,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '공개 npm 0.3.0(OIDC Sigstore provenance 적용) 및 strict 격리 pnpm@10에서 ESM·CJS, CLI, 9개 도구 stdio MCP 핸드셰이크를 확인했어요. 51회 동시·연속 stdio 소크와 실 @ihyeon/error-to-test·@ihyeon/perf-median·@ihyeon/a11y-gate 비모킹 연동, Ubuntu(Node 22/24/26)·macOS·Windows CI(8/8), publint --strict·attw를 통과했어요. 0.3.2에서는 미검사 3건이 해결로 집계되지 않았고, 404와 잘못 쓴 성능 예산 키를 거절했어요.',
       stack: ['TypeScript', 'Node.js', 'MCP', 'Zod'],
-      release: 'npm 0.3.6 · 로컬 stdio MCP 서버·CLI·API',
+      release: 'npm 0.3.7 · 로컬 stdio MCP 서버·CLI·API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/qa-mcp' },
@@ -218,7 +218,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '공개 npm 0.1.2(OIDC Sigstore provenance 적용) 및 strict 격리 pnpm@10에서 ESM/CJS(`.`: 23 / `./core`: 16) 및 CLI를 확인했어요. Playwright Chromium 캐시 자동 탐색, 다크/라이트 HTML 리포트 실 Chrome Lighthouse 접근성 100/100, Ubuntu(Node 22.22/24/26)·macOS·Windows 실 Lighthouse E2E(8/8)와 publint --strict·attw(8/8 🟢)를 통과했어요. 0.1.3에서는 예산 키의 오타를 거절하고 수정할 키를 안내했어요. 올바른 예산의 통과와 제한 초과도 확인했어요.',
       stack: ['TypeScript', 'Node.js', 'Lighthouse', 'CLI'],
-      release: 'npm 0.1.6 · CLI·ESM/CJS API·HTML/MD 리포트',
+      release: 'npm 0.1.7 · CLI·ESM/CJS API·HTML/MD 리포트',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/perf-median' },
@@ -248,7 +248,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/webview-bridge-mock' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/webview-bridge-mock' },
-        { label: 'v0.1.5 릴리스', href: 'https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.5' },
+        { label: 'v0.1.6 릴리스', href: 'https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.6' },
       ],
     },
     {
@@ -315,7 +315,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '공개 npm 0.1.0(첫 버전부터 OIDC Sigstore provenance 적용) 타볼 SHA-512 무결성 및 strict 격리 pnpm@10 소비를 확인했어요. Ubuntu(Node 22/24/26)·macOS·Windows CI(8/8)에서 17개 테스트(다크모드 명도 대비·버튼 이름 회귀→베이스라인→신규 실패→만료 waiver 실패·자체 HTML 리포트 8타겟 도그푸딩 0건), publint --strict·attw(8/8 🟢)를 통과했어요. 0.1.1에서는 404를 검사 실패로 처리하고, 검사 범위를 줄였을 때 미검사 3건을 해결에서 제외했어요. 실제 수정 후에는 4건이 해결로 집계됐어요.',
       stack: ['TypeScript', 'Playwright', 'axe-core', 'CLI'],
-      release: 'npm 0.1.4 · CLI·ESM/CJS API·HTML/MD 리포트',
+      release: 'npm 0.1.5 · CLI·ESM/CJS API·HTML/MD 리포트',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/a11y-gate' },
@@ -463,7 +463,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'With published 0.2.43 packages, I verified synthetic React errors and per-release source maps (Chromium, Firefox, WebKit), strict CSP (strict-dynamic and nonce), Web Worker guards, Next.js 16, Vite 8 SSR, Webpack 5 bundling, Linux/Windows CI, publint, attw and strict pnpm checks. Capture, offline-to-online same eventId delivery and pagehide sending were verified on iOS 18.6 Simulator Safari and an Android 16 System WebView emulator; physical devices and Android Chrome remain unverified. In 0.2.45, the full and lightweight SDK builds retried with the same event ID after a 503 and received 204 across eight browser and Worker combinations. In React 18.3.1 development mode, the fallback and submitted event also shared an ID.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
-      release: 'npm 0.2.51 · SDK, React and Protocol · Self-hosted collector and viewer',
+      release: 'npm 0.2.52 · SDK, React and Protocol · Self-hosted collector and viewer',
       links: [
         { label: 'Error viewer', href: 'https://logs.hyeonse.dev/' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
@@ -491,7 +491,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'With published 0.5.21 installs, I verified per-project lookup across two projects sharing an event ID, a 10,000-event JSONL performance/memory regression test, Chromium review UI E2E with axe-core WCAG 2.0 A/AA (0 violations), Linux, macOS and Windows CI (including Korean and space paths), plus publint, attw and strict pnpm checks. With the published 0.5.23 package, 4,000- and 10,000-event inputs retained their IDs, and the Chromium result for a reviewed scenario linked back to two source errors.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
-      release: 'npm 0.5.27 · Zero-dependency CLI and ESM/CJS API',
+      release: 'npm 0.5.28 · Zero-dependency CLI and ESM/CJS API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/error-to-test' },
@@ -569,7 +569,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'Verified published npm 0.3.0 (with OIDC Sigstore provenance) and strict isolated pnpm@10 installs across ESM/CJS, CLI and live 9-tool stdio MCP handshakes. Passed a 51-call concurrent stdio soak, non-mocked interop with real @ihyeon/error-to-test, @ihyeon/perf-median and @ihyeon/a11y-gate, Ubuntu (Node 22/24/26), macOS and Windows CI (8/8), publint --strict and attw. In 0.3.2, three untested combinations stayed untested, and HTTP 404 and misspelled performance budget keys were rejected.',
       stack: ['TypeScript', 'Node.js', 'MCP', 'Zod'],
-      release: 'npm 0.3.6 · Local stdio MCP server, CLI and API',
+      release: 'npm 0.3.7 · Local stdio MCP server, CLI and API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/qa-mcp' },
@@ -594,7 +594,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'Verified published npm 0.1.2 (with OIDC Sigstore provenance) and strict isolated pnpm@10 installs (ESM/CJS 23 root / 16 core exports and CLI). Passed Playwright Chromium cache auto-discovery, Lighthouse 100/100 accessibility on light/dark HTML reports, Ubuntu (Node 22.22/24/26), macOS and Windows live Lighthouse E2E (8/8), publint --strict and attw (8/8 🟢). In 0.1.3, a misspelled budget key was rejected with a suggested correction. Valid budgets passed or failed according to their limits.',
       stack: ['TypeScript', 'Node.js', 'Lighthouse', 'CLI'],
-      release: 'npm 0.1.6 · CLI, ESM/CJS API and HTML/MD reports',
+      release: 'npm 0.1.7 · CLI, ESM/CJS API and HTML/MD reports',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/perf-median' },
@@ -624,7 +624,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/webview-bridge-mock' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/webview-bridge-mock' },
-        { label: 'v0.1.5 release', href: 'https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.5' },
+        { label: 'v0.1.6 release', href: 'https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.6' },
       ],
     },
     {
@@ -691,7 +691,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'Verified published npm 0.1.0 (with OIDC Sigstore provenance from the first release), tarball SHA-512 integrity and strict isolated pnpm@10 installs. Passed Ubuntu (Node 22/24/26), macOS and Windows CI (8/8) with 17 tests (dark-mode contrast & button-name regression → baseline → new regression fail → expired waiver fail → 8-target dogfood self-audit with 0 violations), publint --strict and attw (8/8 🟢). In 0.1.1, HTTP 404 failed the scan. Narrowing the scope left three combinations untested, and fixing the original violations counted four as resolved.',
       stack: ['TypeScript', 'Playwright', 'axe-core', 'CLI'],
-      release: 'npm 0.1.4 · CLI, ESM/CJS API and HTML/MD reports',
+      release: 'npm 0.1.5 · CLI, ESM/CJS API and HTML/MD reports',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/a11y-gate' },
