@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "next dev --hostname 127.0.0.1",
-    "build": "node scripts/ensure-fonts.mjs && next build",
+    "build": "node scripts/ensure-fonts.mjs && next build && node scripts/externalize-scripts.mjs",
     "preview": "node scripts/preview.mjs",
     "check": "next typegen && tsc --noEmit",
     "check:search": "node scripts/check-search.mjs",

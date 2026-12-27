@@ -42,5 +42,5 @@ v0.2.2의 창 표시 검사에는 합성 이미지를 썼어요. 공개 ZIP은 A
 
 - [HoverShot v0.2.2 릴리스와 검증 범위](https://github.com/hyeonse-swing/hovershot-macos/releases/tag/v0.2.2)
 - [HoverShot v0.2.3 릴리스](https://github.com/hyeonse-swing/hovershot-macos/releases/tag/v0.2.3)
-- [고정 소스의 떠 있는 창 구현](https://github.com/hyeonse-swing/hovershot-macos/blob/93b8f824ec84eb8d1fc32c257e077d3212784273/Apps/HoverShotMac/FloatingShots/FloatingWindowCoordinator.swift)
-- [고정 소스의 README](https://github.com/hyeonse-swing/hovershot-macos/blob/93b8f824ec84eb8d1fc32c257e077d3212784273/README.ko.md)
+- [고정 소스의 떠 있는 창 구현](https://github.com/hyeonse-swing/hovershot-macos/blob/5eecf737103b5965060645096812369b9393aebd/Apps/HoverShotMac/FloatingShots/FloatingWindowCoordinator.swift)
+- [고정 소스의 README](https://github.com/hyeonse-swing/hovershot-macos/blob/5eecf737103b5965060645096812369b9393aebd/README.ko.md)

@@ -42,5 +42,5 @@ In a separate device check, the public ZIP ran on an Apple Silicon Mac with macO
 
 - [HoverShot v0.2.2 release and verification scope](https://github.com/hyeonse-swing/hovershot-macos/releases/tag/v0.2.2)
 - [HoverShot v0.2.3 release](https://github.com/hyeonse-swing/hovershot-macos/releases/tag/v0.2.3)
-- [Floating window implementation at the pinned source commit](https://github.com/hyeonse-swing/hovershot-macos/blob/93b8f824ec84eb8d1fc32c257e077d3212784273/Apps/HoverShotMac/FloatingShots/FloatingWindowCoordinator.swift)
-- [README at the pinned source commit](https://github.com/hyeonse-swing/hovershot-macos/blob/93b8f824ec84eb8d1fc32c257e077d3212784273/README.md)
+- [Floating window implementation at the pinned source commit](https://github.com/hyeonse-swing/hovershot-macos/blob/5eecf737103b5965060645096812369b9393aebd/Apps/HoverShotMac/FloatingShots/FloatingWindowCoordinator.swift)
+- [README at the pinned source commit](https://github.com/hyeonse-swing/hovershot-macos/blob/5eecf737103b5965060645096812369b9393aebd/README.md)

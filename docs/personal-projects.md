@@ -2,6 +2,12 @@
 
 2026-11-07에 각 공개 저장소의 `main`, README·관련 구현·검증 문서, npm 메타데이터와 GitHub 릴리스를 확인했다. 2026-11-16에는 Hyeonse Design System, Flow QA, Browser Error Log, Error to Test의 아래 고정 커밋·릴리스와 검증 기록을 확인했고, 2026-11-17~20과 2026-12-10 공개본 근거를 상단에 날짜별로 추가했다. 화면의 문구는 [personal-projects.ts](../src/data/personal-projects.ts)의 한·영 데이터로 관리한다. 공개 릴리스 기능과 기록된 로컬·시뮬레이터·CI 검증을 설명하며, 실제 사용자 수·시간 절감·운영 도입률·물리 기기 검증은 주장하지 않는다.
 
+## 2026-12-27 개인 앱과 QA 도구 보안 패치
+
+- [QA DevTools Extension 0.1.4](https://github.com/hyeonse-swing/qa-devtools-extension/releases/tag/v0.1.4)은 기록을 중지하면 페이지 감시를 해제한다. 공유할 때 기본으로 제외되는 내용을 합성 입력으로 검사했다.
+- [QA Action 1.1.2](https://github.com/hyeonse-swing/qa-action/releases/tag/v1.1.2)는 상태와 수치만 요약하고 녹화·댓글·원본 보고서를 개별 옵션으로 분리했다.
+- [HoverShot 0.3.1](https://github.com/hyeonse-swing/hovershot-macos/releases/tag/v0.3.1)은 녹화마다 소리 포함 여부를 묻는다. [YouTube Music Companion 0.19.1](https://github.com/hyeonse-swing/youtube-music-companion-macos/releases/tag/v0.19.1)은 온라인 가사 검색을 사용자가 켜야 요청한다. 두 앱 모두 Apple 미공증이다. 아래의 실기기 검증 기록은 각 당시 버전 기준이다.
+
 ## 2026-12-27 공개 QA 패키지 12종
 
 [QA Suite 버전표](https://qa.hyeonse.dev/?lang=ko#matrix)와 npm 공개 설치본의 버전, Node 지원 범위, 무결성을 대조했다. [Ubuntu·Windows 연동 검사](https://github.com/hyeonse-swing/ihyeon-qa-hub/actions/runs/51975919871)에서 npm과 pnpm으로 설치해 실행했다. [Node 호환성 검사](https://github.com/hyeonse-swing/ihyeon-qa-hub/actions/runs/51975923159)는 Ubuntu·Windows·macOS에서 각 패키지가 지원하는 버전만 검사했다.
@@ -118,7 +124,7 @@
 | Flow QA | [`4985307`](https://github.com/hyeonse-swing/flow-qa/tree/4985307e803e31da2795369e8396e0af29eed5a3) | [`@ihyeon/flow-qa` 0.9.0](https://www.npmjs.com/package/@ihyeon/flow-qa/v/0.9.0), [v0.9.0 릴리스](https://github.com/hyeonse-swing/flow-qa/releases/tag/v0.9.0) |
 | Browser Error Log | [`d261307`](https://github.com/hyeonse-swing/browser-error-log/tree/d26130776800a38bb844d07e4861f2bf2c13f71e) | [v0.2.13 릴리스](https://github.com/hyeonse-swing/browser-error-log/releases/tag/v0.2.13): [`@ihyeon/browser-error-log`](https://www.npmjs.com/package/@ihyeon/browser-error-log/v/0.2.13), [`@ihyeon/browser-error-log-react`](https://www.npmjs.com/package/@ihyeon/browser-error-log-react/v/0.2.13), [`@ihyeon/browser-error-log-protocol`](https://www.npmjs.com/package/@ihyeon/browser-error-log-protocol/v/0.2.13) 모두 0.2.13 |
 | Error to Test | [`7a81c38`](https://github.com/hyeonse-swing/error-to-test/tree/7a81c383be36c2487a0aee9f732152cac1ff9769) | [`@ihyeon/error-to-test` 0.4.0](https://www.npmjs.com/package/@ihyeon/error-to-test/v/0.4.0), [v0.4.0 릴리스](https://github.com/hyeonse-swing/error-to-test/releases/tag/v0.4.0) |
-| HoverShot | [`93b8f82`](https://github.com/hyeonse-swing/hovershot-macos/tree/93b8f824ec84eb8d1fc32c257e077d3212784273) | [v0.2.2 릴리스](https://github.com/hyeonse-swing/hovershot-macos/releases/tag/v0.2.2)의 macOS 14+ Apple Silicon ZIP. 녹화는 macOS 15+에서 지원. 로컬 개발 서명, Apple 미공증 |
+| HoverShot | [`5eecf73`](https://github.com/hyeonse-swing/hovershot-macos/tree/5eecf737103b5965060645096812369b9393aebd) | [v0.2.2 릴리스](https://github.com/hyeonse-swing/hovershot-macos/releases/tag/v0.2.2)의 macOS 14+ Apple Silicon ZIP. 녹화는 macOS 15+에서 지원. 로컬 개발 서명, Apple 미공증 |
 
 이 표는 각 행의 확인일에 공개된 상태다. Browser Error Log의 무스코프 npm 패키지 3개는 2026-11-07에 `deprecated` 안내를 확인했으므로 화면에는 새 `@ihyeon/*` 주소만 연결했다. 아래의 2026-11-07 설명 중 갱신하지 않은 항목은 당시 고정 커밋에 근거한다.
 
@@ -154,6 +160,6 @@
 
 ## HoverShot
 
-- [README](https://github.com/hyeonse-swing/hovershot-macos/blob/93b8f824ec84eb8d1fc32c257e077d3212784273/README.md), [떠 있는 창 구현](https://github.com/hyeonse-swing/hovershot-macos/blob/93b8f824ec84eb8d1fc32c257e077d3212784273/Apps/HoverShotMac/FloatingShots/FloatingWindowCoordinator.swift): 영역·창·시간 지연 캡처를 다른 앱 위에 띄운다. 투명도·클릭 통과와 창 상태를 사용자가 조절한다. v0.2.2는 전역 화면 좌표를 AppKit 창 생성 뒤 다시 적용해, 여러 모니터에서 캡처 결과와 사용자가 옮긴 창 위치를 보존한다.
-- [OCR 구현](https://github.com/hyeonse-swing/hovershot-macos/blob/93b8f824ec84eb8d1fc32c257e077d3212784273/Apps/HoverShotMac/Analysis/TextRecognitionService.swift), [녹화 자르기](https://github.com/hyeonse-swing/hovershot-macos/blob/93b8f824ec84eb8d1fc32c257e077d3212784273/Apps/HoverShotMac/Capture/RecordingTrimExportService.swift), [GIF 내보내기](https://github.com/hyeonse-swing/hovershot-macos/blob/93b8f824ec84eb8d1fc32c257e077d3212784273/Apps/HoverShotMac/Capture/RecordingGIFExportService.swift): 캡처 라이브러리의 OCR 검색·편집·주석·내보내기와 영역·창 녹화의 자르기·GIF 내보내기를 제공한다.
+- [README](https://github.com/hyeonse-swing/hovershot-macos/blob/5eecf737103b5965060645096812369b9393aebd/README.md), [떠 있는 창 구현](https://github.com/hyeonse-swing/hovershot-macos/blob/5eecf737103b5965060645096812369b9393aebd/Apps/HoverShotMac/FloatingShots/FloatingWindowCoordinator.swift): 영역·창·시간 지연 캡처를 다른 앱 위에 띄운다. 투명도·클릭 통과와 창 상태를 사용자가 조절한다. v0.2.2는 전역 화면 좌표를 AppKit 창 생성 뒤 다시 적용해, 여러 모니터에서 캡처 결과와 사용자가 옮긴 창 위치를 보존한다.
+- [OCR 구현](https://github.com/hyeonse-swing/hovershot-macos/blob/5eecf737103b5965060645096812369b9393aebd/Apps/HoverShotMac/Analysis/TextRecognitionService.swift), [녹화 자르기](https://github.com/hyeonse-swing/hovershot-macos/blob/5eecf737103b5965060645096812369b9393aebd/Apps/HoverShotMac/Capture/RecordingTrimExportService.swift), [GIF 내보내기](https://github.com/hyeonse-swing/hovershot-macos/blob/5eecf737103b5965060645096812369b9393aebd/Apps/HoverShotMac/Capture/RecordingGIFExportService.swift): 캡처 라이브러리의 OCR 검색·편집·주석·내보내기와 영역·창 녹화의 자르기·GIF 내보내기를 제공한다.
 - [v0.2.2 릴리스 기록](https://github.com/hyeonse-swing/hovershot-macos/releases/tag/v0.2.2): 2026-11-16 확인한 공개 기록상 연결된 모니터 3대에서 합성 이미지로 실제 AppKit 창 표시·위치 복원과 25개 회귀 테스트를 확인했다. Release 빌드·서명·ZIP 무결성 검사도 기록됐다. 이번 포트폴리오 편집자가 재실행한 검사는 아니며, 사용자 환경의 실제 캡처·권한 흐름 전체는 검증되지 않았다. 다운로드 ZIP은 로컬 서명으로 패키징한 Apple 미공증 빌드다.
