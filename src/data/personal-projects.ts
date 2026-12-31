@@ -60,7 +60,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.16.5에서는 Windows에서 두 명령이 동시에 설정을 저장할 때 파일이 잠시 잠기면 다시 시도해요. 잠금이 풀리지 않으면 원본을 유지해요. Windows의 Node 26에서 동시 저장을 포함한 테스트 193개를 통과했고, TypeScript 7.1.2로 ESM과 CommonJS 양쪽의 타입을 확인했어요.',
       stack: ['TypeScript', 'Node.js', 'e2e', 'Zod'],
-      release: 'npm 0.16.5 · CLI·로컬 웹 UI·프로그래밍 API',
+      release: 'npm 0.16.6 · CLI·로컬 웹 UI·프로그래밍 API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/flow-qa' },
@@ -87,7 +87,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.2.52의 전체판과 경량판을 Chromium·Firefox·WebKit에서 각각 실행했어요. React 18용 테스트가 19로 실행되는 실수를 잡기 위해 브라우저에서 React와 React DOM의 버전을 함께 확인해요. 18.3.1과 19.3.1 모두 합성 오류가 났을 때 대체 화면이 열렸고 필터로 지운 스택은 전송되지 않았어요.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
-      release: 'npm 0.2.52 · SDK·React·Protocol · 자체 수집기·뷰어',
+      release: 'npm 0.2.53 · SDK·React·Protocol · 자체 수집기·뷰어',
       links: [
         { label: '오류 뷰어', href: 'https://logs.hyeonse.dev/' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
@@ -116,7 +116,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.5.28로 합성 오류를 테스트로 바꾸고 실행 결과를 원본 오류에 연결했어요. 한글 제목을 정규화한 뒤 ID까지 합쳐 512바이트인 경우는 검증을 통과했고, 513바이트인 경우는 작업 폴더를 만들기 전에 중단했어요.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
-      release: 'npm 0.5.28 · 무의존성 CLI·ESM/CJS API',
+      release: 'npm 0.5.29 · 무의존성 CLI·ESM/CJS API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/error-to-test' },
@@ -142,7 +142,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.5.3에서 Flow QA 0.16.5의 합성 실행 기록을 1280×720 H.264 영상으로 만들었어요. 숨겨진 문구까지 포함해야 통과하는 검사는 원래 실행과 재생에서 모두 실패했고, 화면에 보이는 문구만 검사하면 둘 다 통과했어요. 모바일은 저장된 클립만 합성해요.',
       stack: ['TypeScript', 'Node.js', 'Playwright', 'FFmpeg'],
-      release: 'npm 0.5.3 · CLI·Node.js API·Codex 스킬',
+      release: 'npm 0.5.4 · CLI·Node.js API·Codex 스킬',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/demo-video' },
@@ -167,7 +167,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.4.9로 이전 버전인 0.1.4의 승인 기록을 옮겨 봤어요. 원본 데이터베이스를 그대로 두고 백업에서 복원해 기존 영수증을 다시 조회했어요. 기본 키가 잘못된 데이터베이스는 백업과 복원을 거부했어요.',
       stack: ['TypeScript', 'React', 'Hyeonse Design System', 'SQLite', 'Playwright'],
-      release: 'npm 0.4.9 · 웹 데모·CLI·API',
+      release: 'npm 0.4.10 · 웹 데모·CLI·API',
       links: [
         { label: '웹 데모', href: 'https://return-desk.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/return-review-console' },
@@ -194,7 +194,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '공식 MCP 레지스트리와 npm에서 0.3.7을 확인했어요. 같은 페이지를 더 좁은 범위로 다시 검사했을 때 빠진 항목을 미검사로 남겼고, 접근성 점수가 없으면 성능 예산 검사를 통과시키지 않았어요.',
       stack: ['TypeScript', 'Node.js', 'MCP', 'Zod'],
-      release: 'npm 0.3.7 · 로컬 stdio MCP 서버·CLI·API',
+      release: 'npm 0.3.8 · 로컬 stdio MCP 서버·CLI·API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/qa-mcp' },
@@ -219,7 +219,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.1.7로 합성 페이지의 전송량을 늘려 예산 초과를 재현하고 원래 크기로 되돌린 뒤 다시 통과하는지 확인했어요. 접근성 하한이 90점일 때 89점과 미측정 결과는 모두 실패했어요.',
       stack: ['TypeScript', 'Node.js', 'Lighthouse', 'CLI'],
-      release: 'npm 0.1.7 · CLI·ESM/CJS API·HTML/MD 리포트',
+      release: 'npm 0.1.8 · CLI·ESM/CJS API·HTML/MD 리포트',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/perf-median' },
@@ -244,12 +244,12 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.1.6으로 iOS 결제 성공과 Android·React Native 결제 취소를 모의 실행했어요. TypeScript 7.1.2에서 기본 API, Playwright 헬퍼, 인스펙터의 타입을 확인하고 세 진입점을 import와 require로 각각 불러왔어요.',
       stack: ['TypeScript', 'Playwright', 'WebView', 'CSS tokens'],
-      release: 'npm 0.1.6 · 무의존성 SDK·Playwright 헬퍼·인스펙터',
+      release: 'npm 0.1.7 · 무의존성 SDK·Playwright 헬퍼·인스펙터',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/webview-bridge-mock' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/webview-bridge-mock' },
-        { label: 'v0.1.6 릴리스', href: 'https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.6' },
+        { label: 'v0.1.7 릴리스', href: 'https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.7' },
       ],
     },
     {
@@ -264,14 +264,14 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       highlights: [
         'Edge와 Safe 모드를 바꾸며 화면 여백을 확인하고, 연결 오류나 HTTP 503 뒤에는 Retry로 같은 주소를 다시 열 수 있어요.',
-        'npx @ihyeon/webview-qa-shell@0.1.9 init qa-shell로 시작해요. 설치와 iOS·Android 실행 명령은 프로젝트 기록에 정리했어요.',
+        'npx @ihyeon/webview-qa-shell@0.1.10 init qa-shell로 시작해요. 설치와 iOS·Android 실행 명령은 프로젝트 기록에 정리했어요.',
       ],
       verification: '0.1.9로 프로젝트를 생성해 주소 7개를 앱과 CLI에서 같은 기준으로 처리하는지 확인했어요. iOS 18.6 시뮬레이터와 Android API 36 에뮬레이터에서는 시험 페이지가 열렸어요. 실기기 검증은 아직 남아 있어요.',
       stack: ['React Native', 'Expo', 'TypeScript', 'WebView'],
-      release: 'npm 0.1.9 프로젝트 생성 CLI · GitHub 소스 릴리스',
+      release: 'npm 0.1.10 프로젝트 생성 CLI · GitHub 소스 릴리스',
       links: [
-        { label: 'npm 0.1.9', href: 'https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.9' },
-        { label: 'v0.1.9 릴리스', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.9' },
+        { label: 'npm 0.1.10', href: 'https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.10' },
+        { label: 'v0.1.10 릴리스', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.10' },
         { label: '아카이브 기록', href: '/work/archive/#archive-webview-qa-shell' },
       ],
     },
@@ -316,7 +316,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.1.5로 같은 페이지를 WCAG A·AA, A, A·AA 순서로 검사했어요. A만 검사했을 때 빠진 AA 위반은 미검사로 남고, 다시 AA를 포함하면 기존 위반으로 표시됐어요. 이 과정에서 해결 건수는 늘지 않았어요.',
       stack: ['TypeScript', 'Playwright', 'axe-core', 'CLI'],
-      release: 'npm 0.1.5 · CLI·ESM/CJS API·HTML/MD 리포트',
+      release: 'npm 0.1.6 · CLI·ESM/CJS API·HTML/MD 리포트',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=ko' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/a11y-gate' },
@@ -439,7 +439,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'In 0.16.5, Flow QA retries a save when two commands briefly lock the same settings file on Windows. If the lock persists, the original file stays intact. All 193 tests passed on Windows with Node 26, including concurrent saves. I checked both ESM and CommonJS types with TypeScript 7.1.2.',
       stack: ['TypeScript', 'Node.js', 'e2e', 'Zod'],
-      release: 'npm 0.16.5 · CLI, local web UI and programmatic API',
+      release: 'npm 0.16.6 · CLI, local web UI and programmatic API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/flow-qa' },
@@ -466,7 +466,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'I ran the full and lite builds of 0.2.52 in Chromium, Firefox and WebKit. Each test checks both React and React DOM in the browser so that a React 19 install cannot silently replace the React 18 test. With 18.3.1 and 19.3.1, a synthetic error opened the fallback UI and the payload omitted both filtered stacks.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
-      release: 'npm 0.2.52 · SDK, React and Protocol · Self-hosted collector and viewer',
+      release: 'npm 0.2.53 · SDK, React and Protocol · Self-hosted collector and viewer',
       links: [
         { label: 'Error viewer', href: 'https://logs.hyeonse.dev/' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
@@ -495,7 +495,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'With 0.5.28, I turned a synthetic error into a test and linked the run back to the error. A normalized Korean title and its ID passed at 512 bytes. At 513 bytes, preparation stopped before creating a workspace.',
       stack: ['TypeScript', 'Node.js', 'CLI', 'Flow QA'],
-      release: 'npm 0.5.28 · Zero-dependency CLI and ESM/CJS API',
+      release: 'npm 0.5.29 · Zero-dependency CLI and ESM/CJS API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/error-to-test' },
@@ -521,7 +521,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'I used 0.5.3 to render a synthetic Flow QA 0.16.5 run as a 1280 × 720 H.264 video. A check that required hidden text failed in both the original run and the replay. Matching only visible text passed in both. Mobile workflows use prerecorded clips.',
       stack: ['TypeScript', 'Node.js', 'Playwright', 'FFmpeg'],
-      release: 'npm 0.5.3 · CLI, Node.js API and Codex skills',
+      release: 'npm 0.5.4 · CLI, Node.js API and Codex skills',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/demo-video' },
@@ -546,7 +546,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'I tested 0.4.9 with approvals saved by 0.1.4. The original database stayed intact, and I could retrieve the previous receipt after restoring the backup. Backup and restore both rejected databases with invalid primary keys.',
       stack: ['TypeScript', 'React', 'Hyeonse Design System', 'SQLite', 'Playwright'],
-      release: 'npm 0.4.9 · Web demo, CLI and API',
+      release: 'npm 0.4.10 · Web demo, CLI and API',
       links: [
         { label: 'Web demo', href: 'https://return-desk.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/return-review-console' },
@@ -573,7 +573,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'I verified 0.3.7 in both the official MCP Registry and npm. When a follow-up scan covered fewer rules, the server kept omitted issues marked as unscanned. A missing accessibility score also failed the performance budget.',
       stack: ['TypeScript', 'Node.js', 'MCP', 'Zod'],
-      release: 'npm 0.3.7 · Local stdio MCP server, CLI and API',
+      release: 'npm 0.3.8 · Local stdio MCP server, CLI and API',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/qa-mcp' },
@@ -598,7 +598,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'I increased the transfer size of a synthetic page to exceed the budget in 0.1.7, then restored the original size and confirmed it passed again. With a minimum accessibility score of 90, both 89 and a missing score failed.',
       stack: ['TypeScript', 'Node.js', 'Lighthouse', 'CLI'],
-      release: 'npm 0.1.7 · CLI, ESM/CJS API and HTML/MD reports',
+      release: 'npm 0.1.8 · CLI, ESM/CJS API and HTML/MD reports',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/perf-median' },
@@ -623,12 +623,12 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'I used 0.1.6 to simulate a successful payment on iOS and cancellations on Android and React Native. I checked the types of the main API, Playwright helper and inspector with TypeScript 7.1.2, then loaded each with both import and require.',
       stack: ['TypeScript', 'Playwright', 'WebView', 'CSS tokens'],
-      release: 'npm 0.1.6 · Zero-dependency SDK, Playwright helper and inspector',
+      release: 'npm 0.1.7 · Zero-dependency SDK, Playwright helper and inspector',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/webview-bridge-mock' },
         { label: 'npm', href: 'https://www.npmjs.com/package/@ihyeon/webview-bridge-mock' },
-        { label: 'v0.1.6 release', href: 'https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.6' },
+        { label: 'v0.1.7 release', href: 'https://github.com/hyeonse-swing/webview-bridge-mock/releases/tag/v0.1.7' },
       ],
     },
     {
@@ -643,14 +643,14 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       highlights: [
         'Switch between Edge and Safe to inspect insets, and use Retry after a connection error or HTTP 503 to open the same address again.',
-        'Start with npx @ihyeon/webview-qa-shell@0.1.9 init qa-shell. See the project note for installation and iOS and Android launch commands.',
+        'Start with npx @ihyeon/webview-qa-shell@0.1.10 init qa-shell. See the project note for installation and iOS and Android launch commands.',
       ],
       verification: 'I generated a project with 0.1.9 and checked that the app and CLI handled seven URL inputs consistently. The test page opened in the iOS 18.6 simulator and Android API 36 emulator. Physical device testing is still pending.',
       stack: ['React Native', 'Expo', 'TypeScript', 'WebView'],
-      release: 'npm 0.1.9 project initializer · GitHub source release',
+      release: 'npm 0.1.10 project initializer · GitHub source release',
       links: [
-        { label: 'npm 0.1.9', href: 'https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.9' },
-        { label: 'v0.1.9 release', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.9' },
+        { label: 'npm 0.1.10', href: 'https://www.npmjs.com/package/@ihyeon/webview-qa-shell/v/0.1.10' },
+        { label: 'v0.1.10 release', href: 'https://github.com/hyeonse-swing/webview-qa-shell/releases/tag/v0.1.10' },
         { label: 'Archive entry', href: '/en/work/archive/#archive-webview-qa-shell' },
       ],
     },
@@ -695,7 +695,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'I scanned the same page with 0.1.5 using WCAG A and AA, then A alone, then both levels again. The omitted AA issue was marked unscanned and returned as an existing issue when I restored AA. The resolved count stayed at zero.',
       stack: ['TypeScript', 'Playwright', 'axe-core', 'CLI'],
-      release: 'npm 0.1.5 · CLI, ESM/CJS API and HTML/MD reports',
+      release: 'npm 0.1.6 · CLI, ESM/CJS API and HTML/MD reports',
       links: [
         { label: 'QA Suite', href: 'https://qa.hyeonse.dev/?lang=en' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/a11y-gate' },
