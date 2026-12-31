@@ -87,7 +87,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: '0.2.52의 전체판과 경량판을 Chromium·Firefox·WebKit에서 각각 실행했어요. React 18용 테스트가 19로 실행되는 실수를 잡기 위해 브라우저에서 React와 React DOM의 버전을 함께 확인해요. 18.3.1과 19.3.1 모두 합성 오류가 났을 때 대체 화면이 열렸고 필터로 지운 스택은 전송되지 않았어요.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
-      release: 'npm 0.2.53 · SDK·React·Protocol · 자체 수집기·뷰어',
+      release: 'npm 0.2.54 · SDK·React·Protocol · 자체 수집기·뷰어',
       links: [
         { label: '오류 뷰어', href: 'https://logs.hyeonse.dev/' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
@@ -467,7 +467,7 @@ const personalProjects: Record<Locale, readonly PersonalProject[]> = {
       ],
       verification: 'I ran the full and lite builds of 0.2.52 in Chromium, Firefox and WebKit. Each test checks both React and React DOM in the browser so that a React 19 install cannot silently replace the React 18 test. With 18.3.1 and 19.3.1, a synthetic error opened the fallback UI and the payload omitted both filtered stacks.',
       stack: ['TypeScript', 'React', 'Node.js', 'SQLite'],
-      release: 'npm 0.2.53 · SDK, React and Protocol · Self-hosted collector and viewer',
+      release: 'npm 0.2.54 · SDK, React and Protocol · Self-hosted collector and viewer',
       links: [
         { label: 'Error viewer', href: 'https://logs.hyeonse.dev/' },
         { label: 'GitHub', href: 'https://github.com/hyeonse-swing/browser-error-log' },
